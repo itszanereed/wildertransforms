@@ -1,8 +1,25 @@
 {
   "functions": {
-    "api/generate-program.js": { "maxDuration": 120 },
-    "api/generate-protocol.js": { "maxDuration": 120 },
-    "api/generate-mealplan.js": { "maxDuration": 300 },
-    "api/swap-meal.js": { "maxDuration": 120 }
-  }
+    "api/generate-program.js": {
+      "maxDuration": 120
+    },
+    "api/generate-protocol.js": {
+      "maxDuration": 120
+    },
+    "api/generate-mealplan.js": {
+      "maxDuration": 300
+    },
+    "api/swap-meal.js": {
+      "maxDuration": 120
+    },
+    "api/cron-reminders.js": {
+      "maxDuration": 60
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron-reminders",
+      "schedule": "0 * * * *"
+    }
+  ]
 }
