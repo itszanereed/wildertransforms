@@ -4,6 +4,7 @@
 
 import { env, sb, caller, telegram, askClaudeForJson, json, esc } from './_shared.js';
 import { SUPPLEMENT_RULES, PRODUCTS } from './_supplement-rules.js';
+import { publishProtocol, holdForReview } from './_publish.js';
 
 const TIMINGS = ['Morning', 'With breakfast', 'Pre-workout', 'Post-workout', 'With dinner', 'Before bed', 'Any time'];
 
@@ -48,6 +49,7 @@ export async function POST(request) {
   try { body = await request.json(); } catch { /* no body */ }
   const coachRun = me.is_coach && !!body.user_id;
   const targetId = coachRun ? body.user_id : me.id;
+  const appRun = !coachRun && me.tier === 'app';   // app-only member: publish automatically (unless it needs a human)
   let firstSubmit = false;
   if (!coachRun) {
     if (!me.active) return json({ error: 'Inactive' }, 403);
@@ -79,7 +81,7 @@ export async function POST(request) {
     return json({ error: 'Client is pregnant or breastfeeding. Supplement guidance should come from their doctor.' }, 400);
   }
 
-  if (firstSubmit) await telegram(`📋 <b>${esc(name)}</b> submitted their supplement questions.\nBuilding their protocol now. You'll get another ping when it's ready to review.`);
+  if (firstSubmit && !appRun) await telegram(`📋 <b>${esc(name)}</b> submitted their supplement questions.\nBuilding their protocol now. You'll get another ping when it's ready to review.`);
 
   const [draftRow] = await sb(`/rest/v1/protocols?select=id,data&user_id=eq.${targetId}&status=in.(generating,draft,failed)&order=created_at.desc&limit=1`);
   const previous = body.instructions && draftRow?.data ? draftRow.data : null;
@@ -111,6 +113,11 @@ Return the protocol as JSON in the required format. No other text.`;
     const items = p.items.map((it) => ({ ...it, link: allowed.has(it.link) ? it.link : '', timing: TIMINGS.includes(it.timing) ? it.timing : 'Any time' }));
     const data = { summary: p.summary, items, total_est_monthly_cost: items.reduce((s, it) => s + (Number(it.est_monthly_cost) || 0), 0) };
     await sb(`/rest/v1/protocols?id=eq.${rowId}`, { method: 'PATCH', body: JSON.stringify({ status: 'draft', data, ai_notes: p.coach_notes || null, updated_at: new Date().toISOString() }) });
+    if (appRun) {
+      if (!isNone(a.medications) || !isNone(a.conditions)) { await holdForReview(name, 'supplement protocol', 'they listed medications or medical conditions'); return json({ ok: true, protocol_id: rowId, held: true }); }
+      await publishProtocol(rowId, targetId, data);
+      return json({ ok: true, protocol_id: rowId, published: true });
+    }
     if (!coachRun) await telegram(`💊 <b>Supplement protocol ready</b>\n${esc(name)} finished the supplement questions.\nReview and publish it in the Coach tab.`);
     return json({ ok: true, protocol_id: rowId });
   } catch (err) {

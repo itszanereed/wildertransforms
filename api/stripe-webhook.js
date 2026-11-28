@@ -6,6 +6,8 @@
 //   STRIPE_WEBHOOK_SECRET        whsec_...   (Stripe → Webhooks → your endpoint → Signing secret)
 //   STRIPE_LINK_FITNESS          plink_...   (ID of your Fitness payment link)
 //   STRIPE_LINK_TRANSFORMATION   plink_...   (ID of your Transformation payment link)
+//   STRIPE_LINK_APP              plink_...,plink_...   (App-only links: monthly, annual, founding; separate with commas)
+//   (Any of these can hold several links separated by commas.)
 //   SUPABASE_URL                 https://xxxx.supabase.co
 //   SUPABASE_SECRET_KEY          sb_secret_... (or legacy service_role key). NEVER put this in the app.
 //   TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID  (already set for the application form)
@@ -101,11 +103,14 @@ async function telegram(text) {
 
 // ---------- Event handling ----------
 const ACTIVE_STATUSES = ['active', 'trialing', 'past_due']; // past_due = grace period while Stripe retries the card
-const tierLabel = (t) => (t === 'transformation' ? 'Transformation' : 'Fitness');
+const tierLabel = (t) => ({ transformation: 'Transformation', fitness: 'Fitness', app: 'Lock In App' }[t] || 'Fitness');
+const linkList = (k) => env(k).split(',').map((x) => x.trim()).filter(Boolean);
 
 function tierFromLink(linkId) {
-  if (linkId && linkId === env('STRIPE_LINK_TRANSFORMATION')) return 'transformation';
-  if (linkId && linkId === env('STRIPE_LINK_FITNESS')) return 'fitness';
+  if (!linkId) return null;
+  if (linkList('STRIPE_LINK_TRANSFORMATION').includes(linkId)) return 'transformation';
+  if (linkList('STRIPE_LINK_FITNESS').includes(linkId)) return 'fitness';
+  if (linkList('STRIPE_LINK_APP').includes(linkId)) return 'app';
   return null;
 }
 
@@ -119,6 +124,10 @@ async function onCheckoutCompleted(s) {
   const tier = matched || 'fitness';
   const id = await findOrCreateUser(email, name);
   const existing = await findProfileByEmail(email);
+  const prev = await sb(`/rest/v1/profiles?select=tier,active,stripe_subscription_id&id=eq.${id}`);
+  const before = prev.ok ? prev.data?.[0] : null;
+  const newSub = typeof s.subscription === 'string' ? s.subscription : s.subscription?.id || null;
+  const switched = before?.active && before.stripe_subscription_id && before.stripe_subscription_id !== newSub;
 
   await upsertProfile(id, {
     email,
@@ -130,21 +139,26 @@ async function onCheckoutCompleted(s) {
     stripe_subscription_id: typeof s.subscription === 'string' ? s.subscription : s.subscription?.id || null,
   });
 
-  const amount = s.amount_total != null ? `$${(s.amount_total / 100).toFixed(2)}/mo` : '';
+  const amount = s.amount_total != null ? `$${(s.amount_total / 100).toFixed(2)}` : '';
   await telegram([
-    '💰 <b>NEW CLIENT PAID</b>',
+    tier === 'app' ? '📱 <b>NEW APP MEMBER</b>' : '💰 <b>NEW CLIENT PAID</b>',
     '',
     `👤 ${esc(name || '—')}`,
     `📧 ${esc(email)}`,
     `🏷 ${tierLabel(tier)} ${esc(amount)}`,
     matched ? '✅ App access is ON' : '⚠️ Payment link not recognized, so the tier was set to Fitness. Check it in Supabase.',
-  ].join('\n'));
+    switched ? `🔁 They switched from ${tierLabel(before.tier)}. Cancel their OLD subscription in Stripe so they aren't charged twice.` : null,
+  ].filter((x) => x !== null).join('\n'));
 }
 
 async function onSubscriptionChanged(sub, deleted = false) {
   const status = deleted ? 'canceled' : sub.status;
   const active = !deleted && ACTIVE_STATUSES.includes(status);
   const rows = await updateBySubscription(sub.id, { active, subscription_status: status });
+  if (!rows.length) {   // an old subscription (e.g. after they switched plans): nobody's access depends on it
+    if (deleted) await telegram(`ℹ️ An old subscription (${esc(sub.id)}) ended. No one's app access changed.`);
+    return;
+  }
   const who = rows[0] ? `${esc(rows[0].full_name || rows[0].email)}` : `subscription ${esc(sub.id)}`;
 
   if (!active) {

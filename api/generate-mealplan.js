@@ -5,6 +5,7 @@
 import { env, sb, caller, telegram, askClaudeForJson, json, esc } from './_shared.js';
 import { TARGETS, NUTRITION_RULES } from './_nutrition-rules.js';
 import { addPhotosToPlan } from './_photos.js';
+import { publishMealPlan, holdForReview, isNone } from './_publish.js';
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const SECTIONS = ['Produce', 'Meat & Seafood', 'Dairy & Eggs', 'Grains & Bread', 'Pantry', 'Frozen', 'Other'];
@@ -128,6 +129,7 @@ export async function POST(request) {
 
   const coachRun = me.is_coach && !!body.user_id;
   const targetId = coachRun ? body.user_id : me.id;
+  const appRun = !coachRun && me.tier === 'app';   // app-only member: publish automatically (unless it needs a human)
   let firstSubmit = false;
   if (!coachRun) {
     if (!me.active) return json({ error: 'Inactive' }, 403);
@@ -176,7 +178,7 @@ export async function POST(request) {
   const targets = gentle ? null : calcTargets(p);
   if (!gentle && !targets) return json({ error: 'Missing or unreadable height, weight, or age. Check their answers.' }, 400);
 
-  if (firstSubmit) await telegram(`📋 <b>${esc(name)}</b> submitted their nutrition questions.\nBuilding their meal plan now. You'll get another ping when it's ready to review.`);
+  if (firstSubmit && !appRun) await telegram(`📋 <b>${esc(name)}</b> submitted their nutrition questions.\nBuilding their meal plan now. You'll get another ping when it's ready to review.`);
 
   const [draftRow] = await sb(`/rest/v1/meal_plans?select=id,data&user_id=eq.${targetId}&status=in.(generating,draft,failed,flagged)&order=created_at.desc&limit=1`);
   const previous = body.instructions && draftRow?.data ? draftRow.data : null;
@@ -232,6 +234,11 @@ Never mention weight loss, "clean" vs "bad" foods, or restriction. Keep the tone
       plan.coach_notes || '',
     ].filter(Boolean).join('\n');
     await sb(`/rest/v1/meal_plans?id=eq.${rowId}`, { method: 'PATCH', body: JSON.stringify({ status: 'draft', data, ai_notes: notes, updated_at: new Date().toISOString() }) });
+    if (appRun) {
+      if (!isNone(n.medical)) { await holdForReview(name, 'meal plan', 'they listed a medical condition that affects what they eat'); return json({ ok: true, plan_id: rowId, held: true }); }
+      await publishMealPlan(rowId, targetId, data);
+      return json({ ok: true, plan_id: rowId, published: true });
+    }
     if (!coachRun) await telegram(`🥗 <b>Meal plan ready</b>\n${esc(name)}'s weekly plan and shopping list are drafted.\nReview and publish in the Coach tab.`);
     return json({ ok: true, plan_id: rowId });
   } catch (err) {

@@ -1,4 +1,5 @@
 // Drafts a training program with Claude from a client's questionnaire.
+// App-only members (tier "app") get it published right away; everyone else's waits for Zane.
 // The draft is saved as status "draft" and is NEVER shown to the client until the coach publishes it.
 //
 // Called by:
@@ -9,6 +10,7 @@
 // Optional: ANTHROPIC_MODEL (defaults below), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
 
 import { COACHING_RULES } from './_coaching-rules.js';
+import { publishProgram } from './_publish.js';
 
 const env = (k) => (process.env[k] || '').trim();
 const MODEL = () => env('ANTHROPIC_MODEL') || 'claude-sonnet-5-5';
@@ -186,6 +188,7 @@ export async function POST(request) {
   // and only if they don't have one yet, or the last attempt failed / got stuck.
   const coachRun = me.is_coach && !!body.user_id;
   const targetId = coachRun ? body.user_id : me.id;
+  const appRun = !coachRun && me.tier === 'app';   // app-only member: publish automatically
   let firstSubmit = false;
   if (!coachRun) {
     if (!me.active) return json({ error: 'Inactive' }, 403);
@@ -209,7 +212,7 @@ export async function POST(request) {
     return json({ error: 'Client is under 18. Program not drafted automatically.' }, 400);
   }
 
-  if (firstSubmit) {
+  if (firstSubmit && !appRun) {
     await telegram(`📋 <b>${esc(client.full_name || client.email)}</b> submitted their training questionnaire.\nDrafting their program now. You'll get another ping when it's ready to review.`);
   }
 
@@ -236,6 +239,10 @@ export async function POST(request) {
       method: 'PATCH',
       body: JSON.stringify({ status: 'draft', title: program.title, data: clientFacing, ai_notes: coach_notes || null, updated_at: new Date().toISOString() }),
     });
+    if (appRun) {
+      await publishProgram(rowId, targetId, clientFacing);
+      return json({ ok: true, program_id: rowId, published: true });
+    }
     if (!coachRun) {
       await telegram(`📝 <b>Program draft ready</b>\n${esc(client.full_name || client.email)} finished their questionnaire.\nReview and publish it in the app's Coach tab.`);
     }
