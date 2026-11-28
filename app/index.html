@@ -417,6 +417,63 @@
   .exm-opt.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
   .exm-opt img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;background:#fff}
   .exm-opt span{font-size:11px;font-weight:600;line-height:1.25;color:var(--text)}
+  /* ---- big update ---- */
+  .ci-card .ci-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+  .ci-row>span{font-size:13px;font-weight:700;color:var(--muted);width:56px}
+  .ci-scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;flex:1}
+  .ci-scale button{height:40px;border-radius:11px;background:var(--card-2);border:1px solid var(--line);font-weight:800;font-size:15px;color:var(--text);transition:transform .1s}
+  .ci-scale button.on{background:rgba(var(--accent-rgb),.16);border-color:var(--accent);color:var(--accent);transform:scale(1.06)}
+  .ci-done-top{display:flex;align-items:center;gap:12px}
+  .ci-check{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(var(--accent-rgb),.14);color:var(--accent);font-weight:900;flex:0 0 auto}
+  .ci-win{margin-top:10px;font-size:14px;line-height:1.45;padding:10px 12px;border-radius:12px;background:var(--card-2)}
+  .card.support{border-color:rgba(var(--accent2-rgb),.35);background:linear-gradient(180deg,rgba(var(--accent2-rgb),.06),transparent),var(--card)}
+  .card.reply{border-color:rgba(var(--accent-rgb),.45)}
+  .weekly-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;border-color:rgba(var(--accent-rgb),.35)}
+  .ci-ten{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+  .ci-ten button{height:38px;border-radius:9px;background:var(--card);border:1px solid var(--line);font-weight:800;font-size:13px;color:var(--text)}
+  .ci-ten button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+  .wk-photos{display:flex;gap:8px;flex-wrap:wrap}
+  .wk-ph{position:relative;width:84px;height:112px;border-radius:12px;overflow:hidden;background:var(--card-2);display:block}
+  .wk-ph img{width:100%;height:100%;object-fit:cover}
+  .wk-ph button{position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-weight:800}
+  .wk-add{width:84px;height:112px;border-radius:12px;border:1px dashed var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer}
+  .ci-table{display:flex;flex-direction:column;gap:6px;margin-top:10px;font-size:13px}
+  .ci-table div{display:grid;grid-template-columns:96px 26px 38px 40px 1fr;gap:6px;align-items:center}
+  .ci-table .w{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .wo-ex{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:12px}
+  .wo-head b{display:block;font-size:16px}
+  .wo-head small{color:var(--muted);font-size:12px}
+  .wo-last{font-size:12px;color:var(--accent);margin:6px 0 2px;font-weight:600}
+  .wo-set{display:grid;grid-template-columns:20px 1fr auto 1fr;gap:8px;align-items:center;margin-top:8px}
+  .wo-set>span{color:var(--muted);font-weight:800;font-size:13px;text-align:center}
+  .wo-set i{font-style:normal;color:var(--muted);font-size:12px;font-weight:700}
+  .wo-set .field{padding:11px 10px;font-size:17px;font-weight:700;text-align:center;border-radius:11px}
+  .wo-actions{display:flex;gap:16px;margin-top:10px}
+  .wo-actions .link{font-size:13px}
+  .pr-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .pr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+  .pr small{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pr b{display:block;font-size:22px;margin:4px 0 2px;background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .pr span{font-size:11px;color:var(--muted)}
+  .wo-hist summary{list-style:none;cursor:pointer}
+  .wo-hist summary::-webkit-details-marker{display:none}
+  .wo-hist summary b{display:block}
+  .wo-hist summary small{color:var(--muted);font-size:13px}
+  .food-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .food-list{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+  .food-row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;padding:8px 10px;border-radius:10px;background:var(--card-2)}
+  .food-row small{display:block;color:var(--muted);font-size:12px}
+  .food-row button{width:28px;height:28px;border-radius:50%;color:var(--muted);font-size:18px;flex:0 0 auto}
+  .food-det summary{font-size:13px;margin-top:10px;cursor:pointer}
+  .day-card.meal{position:relative}
+  .ate{position:absolute;right:44px;top:12px;z-index:2;font-size:12px;font-weight:800;padding:7px 10px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+  .ate.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+  .f-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+  .f-plus{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(var(--accent-rgb),.14);color:var(--accent);font-weight:900;flex:0 0 auto}
+  .needs .need-why{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .needs .pill{font-size:10.5px;padding:5px 8px}
+  .app-members summary{list-style:none;cursor:pointer}
+  .card.upgrade{border-color:rgba(var(--accent-rgb),.35);background:radial-gradient(ellipse 80% 120% at 100% 0%,rgba(var(--accent-rgb),.14),transparent 70%),var(--card)}
 </style>
 </head>
 <body>
@@ -571,6 +628,37 @@ function makeSupabaseApi() {
     },
     async deleteWeight(id) { must(await sb.from('weight_logs').delete().eq('id', id)); },
     async coachWeights() { return must(await sb.from('weight_logs').select('user_id,weight_lb,log_date').order('log_date', { ascending: false }).limit(3000)); },
+    // ---- Check-ins ----
+    async checkins(uid) { return must(await sb.from('checkins').select('*').eq('user_id', uid).order('check_date', { ascending: false }).limit(90)); },
+    async saveCheckin(row) {
+      const { data: ses } = await sb.auth.getSession();
+      return must(await sb.from('checkins').upsert({ user_id: ses.session.user.id, ...row }, { onConflict: 'user_id,kind,check_date' }).select('*').single());
+    },
+    async uploadCheckinPhoto(blob, name) {
+      const { data: ses } = await sb.auth.getSession();
+      const path = `${ses.session.user.id}/${name}`;
+      must(await sb.storage.from('checkins').upload(path, blob, { contentType: 'image/jpeg', upsert: true }));
+      return path;
+    },
+    async photoUrls(paths) { const r = await sb.storage.from('checkins').createSignedUrls(paths, 3600); if (r.error) throw r.error; return (r.data || []).map(x => x.signedUrl); },
+    async notifyCheckin(id) {
+      const { data } = await sb.auth.getSession();
+      await fetch('/api/checkin-notify', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + (data.session?.access_token || '') }, body: JSON.stringify({ id }) }).catch(() => {});
+    },
+    async markReplySeen(id) { must(await sb.from('checkins').update({ reply_seen_at: new Date().toISOString() }).eq('id', id)); },
+    async coachCheckins(since) { return must(await sb.from('checkins').select('*').gte('check_date', since).order('check_date', { ascending: false }).limit(2000)); },
+    async coachReply(id, reply) { must(await sb.rpc('coach_reply_checkin', { checkin_id: id, reply })); },
+    // ---- Workouts ----
+    async workouts(uid) { return must(await sb.from('workout_logs').select('id,log_date,day_name,entries,created_at').eq('user_id', uid).order('created_at', { ascending: false }).limit(300)); },
+    async logWorkout(row) { return must(await sb.from('workout_logs').insert(row).select('id,log_date,day_name,entries,created_at').single()); },
+    async deleteWorkout(id) { must(await sb.from('workout_logs').delete().eq('id', id)); },
+    async coachWorkouts(since) { return must(await sb.from('workout_logs').select('user_id,log_date,day_name,entries,created_at').gte('log_date', since).order('created_at', { ascending: false }).limit(2000)); },
+    // ---- Food log ----
+    async foods(uid, since) { return must(await sb.from('food_logs').select('id,log_date,name,kcal,protein,carbs,fat,servings,meal_ref,created_at').eq('user_id', uid).gte('log_date', since).order('created_at', { ascending: true }).limit(1500)); },
+    async logFood(row) { return must(await sb.from('food_logs').insert(row).select('id,log_date,name,kcal,protein,carbs,fat,servings,meal_ref,created_at').single()); },
+    async deleteFood(id) { must(await sb.from('food_logs').delete().eq('id', id)); },
+    async coachFoods(since) { return must(await sb.from('food_logs').select('user_id,log_date,kcal,protein,carbs,fat,servings').gte('log_date', since).limit(5000)); },
+    async coachSuppLogs(since) { return must(await sb.from('supplement_logs').select('user_id,log_date').gte('log_date', since).limit(5000)); },
     async compounds() { return must(await sb.from('peptide_compounds').select('id,name,dose,days,sites').eq('archived', false).order('created_at')); },
     async addCompound(row) { return must(await sb.from('peptide_compounds').insert(row).select('id,name,dose,days,sites').single()); },
     async updateCompound(id, row) { must(await sb.from('peptide_compounds').update(row).eq('id', id)); },
@@ -602,7 +690,16 @@ function makeDemoApi() {
   const suppIntakes = [{ user_id: 'sarah', answers: { budget: '$50–100 / month', goals: ['Recovery', 'Sleep'], current: 'none', medications: 'none', conditions: 'none', allergies_diet: 'none', caffeine: 'I handle caffeine fine', pregnant: 'No' } }];
   const protocols = [];
   const nutIntakes = [], mealPlans = [], shopProg = {};
-  let demoSettings = null; const demoComps = [], demoLogs = [], demoBadges = [], demoWeights = [];
+  let demoSettings = null; const demoComps = [], demoLogs = [], demoBadges = [], demoWeights = [], demoPhotos = {};
+  // Sample coach data: Sarah sent a weekly check-in and has been quiet / low lately
+  const demoCheckins = [
+    { id: 'k1', user_id: 'sarah', kind: 'weekly', check_date: addDays(TODAY(), -1), answers: { week: 6, workouts: 3, nutrition: 7, win: 'Hit a hip thrust PR, 185 for 8.', hard: 'Work stress, slept badly midweek.', need: 'Can we swap Thursday to a home workout?' }, photos: [], created_at: new Date().toISOString() },
+    { id: 'k2', user_id: 'sarah', kind: 'daily', check_date: addDays(TODAY(), -1), mood: 2, energy: 2, sleep: 2, win: '', photos: [] },
+    { id: 'k3', user_id: 'sarah', kind: 'daily', check_date: addDays(TODAY(), -2), mood: 2, energy: 3, sleep: 2, win: 'Got my walk in', photos: [] }];
+  const demoWorkouts = [{ id: 'wo1', user_id: 'demo', log_date: addDays(TODAY(), -3), day_name: 'Day 1: Lower (Glute focus)', created_at: new Date(Date.now() - 3 * 864e5).toISOString(), entries: [
+    { name: 'Hip Thrust', sets: [{ w: 135, r: 10 }, { w: 135, r: 9 }, { w: 135, r: 8 }, { w: 135, r: 8 }] },
+    { name: 'Romanian Deadlift', sets: [{ w: 95, r: 10 }, { w: 95, r: 10 }, { w: 95, r: 9 }] }] }];
+  const demoFoods = [];
   const M = (slot, title, ing, ins, c, p, cb, f) => ({ slot, title, ingredients: ing, instructions: ins, calories: c, protein_g: p, carbs_g: cb, fat_g: f });
   const DEMO_MEALPLAN = { summary: 'Simple, high-protein meals you can prep twice a week. Rice bowls on training days, a little lighter on rest days.', gentle: false,
     targets: { calories: 2675, protein_g: 160, carbs_g: 330, fat_g: 80 },
@@ -736,6 +833,23 @@ function makeDemoApi() {
     async logWeight(weight_lb, log_date) { const i = demoWeights.findIndex(w => w.log_date === log_date); const row = { id: 'w' + (++n), weight_lb, log_date }; if (i > -1) demoWeights.splice(i, 1); demoWeights.unshift(row); return row; },
     async deleteWeight(id) { const i = demoWeights.findIndex(w => w.id === id); if (i > -1) demoWeights.splice(i, 1); },
     async coachWeights() { return [...demoWeights.map(w => ({ ...w, user_id: 'demo' })), ...[0, 7, 14, 21, 28].map((d, k) => ({ user_id: 'sarah', weight_lb: 152 - k * 0.8, log_date: addDays(TODAY(), d - 28) }))]; },
+    async checkins() { return demoCheckins.filter(c => c.user_id === 'demo').sort((a, b) => a.check_date < b.check_date ? 1 : -1); },
+    async saveCheckin(row) { const i = demoCheckins.findIndex(c => c.user_id === 'demo' && c.kind === row.kind && c.check_date === row.check_date); const r = { id: 'k' + (++n), user_id: 'demo', photos: [], created_at: new Date().toISOString(), ...(i > -1 ? demoCheckins[i] : {}), ...row }; if (i > -1) demoCheckins.splice(i, 1); demoCheckins.unshift(r); return { ...r }; },
+    async uploadCheckinPhoto(blob, name) { const u = URL.createObjectURL(blob); demoPhotos['demo/' + name] = u; return 'demo/' + name; },
+    async photoUrls(paths) { return paths.map(p => demoPhotos[p] || ''); },
+    async notifyCheckin() {},
+    async markReplySeen(id) { const c = demoCheckins.find(x => x.id === id); if (c) c.reply_seen_at = new Date().toISOString(); },
+    async coachCheckins() { return demoCheckins.slice(); },
+    async coachReply(id, reply) { const c = demoCheckins.find(x => x.id === id); if (c) Object.assign(c, { coach_reply: reply, replied_at: new Date().toISOString(), reply_seen_at: null }); },
+    async workouts() { return demoWorkouts.filter(w => w.user_id === 'demo').map(w => ({ ...w })); },
+    async logWorkout(row) { const r = { id: 'wo' + (++n), user_id: 'demo', created_at: new Date().toISOString(), ...row }; demoWorkouts.unshift(r); return { ...r }; },
+    async deleteWorkout(id) { const i = demoWorkouts.findIndex(w => w.id === id); if (i > -1) demoWorkouts.splice(i, 1); },
+    async coachWorkouts() { return demoWorkouts.slice(); },
+    async foods() { return demoFoods.filter(f => f.user_id === 'demo').map(f => ({ ...f })); },
+    async logFood(row) { const r = { id: 'f' + (++n), user_id: 'demo', created_at: new Date().toISOString(), servings: 1, ...row }; demoFoods.push(r); return { ...r }; },
+    async deleteFood(id) { const i = demoFoods.findIndex(f => f.id === id); if (i > -1) demoFoods.splice(i, 1); },
+    async coachFoods() { return demoFoods.slice(); },
+    async coachSuppLogs() { return logs.map(l => ({ user_id: 'demo', log_date: l.log_date })); },
     async compounds() { return demoComps.slice(); },
     async addCompound(row) { const c = { id: 'c' + (++n), ...row }; demoComps.push(c); return c; },
     async updateCompound(id, row) { Object.assign(demoComps.find(c => c.id === id), row); },
@@ -820,7 +934,7 @@ function bindAppearance() {
 /* ==========================================================
    STATE + RENDERING
    ========================================================== */
-const S = { user: null, profile: null, tab: 'today', date: TODAY(), sups: [], logs: new Set(), streak: 0, loginEmail: '', loginStep: 'email', welcome: new URLSearchParams(location.search).has('welcome'), intake: null, program: null, suppIntake: null, protocol: null, nutIntake: null, mealPlan: null, settings: null, compounds: [], injLogs: [], overlay: null, pepReady: false, badges: [], weights: [], avReady: false };
+const S = { user: null, profile: null, tab: 'today', date: TODAY(), sups: [], logs: new Set(), streak: 0, loginEmail: '', loginStep: 'email', welcome: new URLSearchParams(location.search).has('welcome'), intake: null, program: null, suppIntake: null, protocol: null, nutIntake: null, mealPlan: null, settings: null, compounds: [], injLogs: [], overlay: null, pepReady: false, badges: [], weights: [], avReady: false, checkins: [], ciReady: false, workouts: [], woReady: false, foods: [], foodReady: false };
 const $app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const key = (id, d) => id + '|' + d;
@@ -922,7 +1036,7 @@ function renderShell() {
   if (S.tab === 'coach') body = viewCoach();
   if (S.tab === 'nutrition') body = viewNutrition();
   const first = (S.profile.full_name || '').split(' ')[0] || 'there';
-  const tierLabel = S.profile.tier === 'transformation' ? 'Transformation' : S.profile.tier === 'fitness' ? 'Fitness' : 'Member';
+  const tierLabel = TIER_NAME[S.profile.tier] || 'Member';
   $app.innerHTML = `
     ${demoBar()}
     <div class="top">
@@ -948,6 +1062,7 @@ function renderShell() {
   bindToday(); bindSheet(); bindMe(); bindProgram(); bindCoach(); bindNutrition(); bindOverlay();
   document.body.style.overflow = S.overlay ? 'hidden' : '';
   maybeInstallHint();
+  appWaitPoll();
 }
 function greeting() { const h = new Date().getHours(); return h < 12 ? 'Good morning,' : h < 18 ? 'Good afternoon,' : 'Good evening,'; }
 
@@ -966,6 +1081,8 @@ function viewToday() {
   const allDone = total && done === total;
   const msg = !total ? 'Add your supplements to start' : allDone ? 'All done. That\'s locking in.' : `${total - done} left to take`;
   return `
+    ${weeklyCards()}
+    ${dailyCard()}
     ${avatarCard()}
     <div class="day">
       <button id="prev" aria-label="Previous day">${ICON.left}</button>
@@ -1004,7 +1121,7 @@ function bindToday() {
   if (Q.on && Q.kind === 'supps') return bindQuestion();
   bindProtocolClient();
   if (S.protocol && !S.protocol.acknowledged_at) return;
-  bindAvatar();
+  bindAvatar(); bindCheckins();
   document.getElementById('prev').onclick = () => { S.date = addDays(S.date, -1); renderShell(); };
   document.getElementById('next').onclick = () => { if (S.date < TODAY()) { S.date = addDays(S.date, 1); renderShell(); } };
   document.getElementById('edit').onclick = () => openSheet(true);
@@ -1085,13 +1202,13 @@ function viewProgram() {
   if (S.intake) return `
     <div class="hero-card">
       <div class="display" style="font-size:34px">Your program is <span class="accent">being built.</span></div>
-      <p class="muted" style="margin-top:10px;line-height:1.55">Zane is personally reviewing your plan. You'll see it right here as soon as it's approved.</p>
-      <div class="steps">
+      ${waitingCopy('program')}
+      ${isAppTier() ? '' : `<div class="steps">
         <div class="st done"><i>✓</i>Questionnaire complete</div>
         <div class="st done"><i>✓</i>Program drafted</div>
         <div class="st now"><i>•</i>Coach review</div>
         <div class="st"><i>4</i>Published to your app</div>
-      </div>
+      </div>`}
     </div>
     <div class="card"><div class="k">While you wait</div><div class="v txt">Keep logging your supplements on the Today tab. Consistency starts now.</div></div>`;
   return `
@@ -1203,14 +1320,17 @@ function viewPublished(p) {
           ${openDay === i ? `<div class="day-body">
             ${day.warmup ? `<div class="ex-note" style="margin:0 0 10px"><b style="color:var(--text)">Warm-up:</b> ${esc(day.warmup)}</div>` : ''}
             ${(day.exercises || []).map((x, xi) => exRow(x, `pub.${i}.${xi}`)).join('')}
+            ${S.woReady ? `<button class="btn btn-primary" data-wostart="${i}" style="margin-top:12px;padding:13px">Start workout</button>` : ''}
           </div>` : ''}
         </div>`).join('')}
     </div>
     ${d.progression ? `<div class="card" style="margin-top:16px"><div class="k">How to progress</div><div class="v txt">${esc(d.progression)}</div></div>` : ''}
-    ${d.cardio ? `<div class="card"><div class="k">Steps & cardio</div><div class="v txt">${esc(d.cardio)}</div></div>` : ''}`;
+    ${d.cardio ? `<div class="card"><div class="k">Steps & cardio</div><div class="v txt">${esc(d.cardio)}</div></div>` : ''}
+    ${trainingLogHtml()}
+    ${upgradeCard()}`;
 }
 function bindPublished() {
-  bindExThumbs();
+  bindExThumbs(); bindTrainingLog();
   document.querySelectorAll('[data-day]').forEach(b => b.onclick = () => { const i = +b.dataset.day; openDay = openDay === i ? -1 : i; renderShell(); });
 }
 
@@ -1240,24 +1360,37 @@ async function loadCoach() {
   C.programs = {}; (programs || []).forEach(p => (C.programs[p.user_id] ||= []).push(p));
   C.intakes = {}; (intakes || []).forEach(i => { if (!C.intakes[i.user_id]) C.intakes[i.user_id] = i; });
   try { C.weights = {}; (await api.coachWeights() || []).forEach(w => (C.weights[w.user_id] ||= []).push(w)); C.weightsReady = true; } catch (e) { C.weightsReady = false; }
+  const since = addDays(TODAY(), -30);
+  const [ci, wo, fd, sl] = await Promise.allSettled([api.coachCheckins(since), api.coachWorkouts(since), api.coachFoods(addDays(TODAY(), -13)), api.coachSuppLogs(addDays(TODAY(), -13))]);
+  const group = (r, k = 'user_id') => { const m = {}; (r.status === 'fulfilled' ? r.value || [] : []).forEach(x => (m[x[k]] ||= []).push(x)); return m; };
+  C.ciReady = ci.status === 'fulfilled'; C.checkins = group(ci);
+  C.woReady = wo.status === 'fulfilled'; C.workouts = group(wo);
+  C.foodReady = fd.status === 'fulfilled'; C.foods = group(fd);
+  C.suppLogs = {}; Object.entries(group(sl)).forEach(([u, rows]) => { C.suppLogs[u] = [...new Set(rows.map(r => r.log_date))].sort().reverse(); });
   C.loaded = true;
 }
 function viewCoach() {
   if (!C.loaded) return `<div class="center" style="min-height:40dvh"><div class="spin"></div></div>`;
   if (C.sel) return viewCoachClient();
   const order = { hot: 0, bad: 1, warn: 2, '': 3, good: 4 };
-  const rows = C.clients.filter(c => c.id !== S.user.id || C.intakes[c.id] || C.suppIntakes[c.id] || C.nutIntakes[c.id])
+  const isApp = c => c.tier === 'app';
+  const appRows = C.clients.filter(c => isApp(c) && c.id !== S.user.id);
+  const rows = C.clients.filter(c => !isApp(c) && (c.id !== S.user.id || C.intakes[c.id] || C.suppIntakes[c.id] || C.nutIntakes[c.id]))
     .map(c => ({ c, st: clientStatus(c), ss: suppStatus(c), ns: nutStatus(c) }))
     .sort((a, b) => Math.min(order[a.st[1]], a.ss ? order[a.ss[1]] : 9, a.ns ? order[a.ns[1]] : 9) - Math.min(order[b.st[1]], b.ss ? order[b.ss[1]] : 9, b.ns ? order[b.ns[1]] : 9));
   return `
-    <div class="sec"><h2>Clients</h2><button class="link" id="cRefresh">Refresh</button></div>
+    ${needsYouHtml()}
+    <div class="sec" style="margin-top:20px"><h2>Clients</h2><button class="link" id="cRefresh">Refresh</button></div>
     <div class="list">
       ${rows.map(({ c, st, ss, ns }) => `
         <button class="row client" data-client="${c.id}">
-          <span style="flex:1;min-width:0"><div class="name">${esc(c.full_name || c.email)}</div><div class="dose">${esc(c.tier ? (c.tier === 'transformation' ? 'Transformation' : 'Fitness') : 'No tier')}${c.active ? '' : ' · inactive'}</div></span>
+          <span style="flex:1;min-width:0"><div class="name">${esc(c.full_name || c.email)}</div><div class="dose">${esc(TIER_NAME[c.tier] || 'No tier')}${c.active ? '' : ' · inactive'}</div></span>
           <span class="pills"><span class="pill ${st[1]}">${st[0]}</span>${ss ? `<span class="pill ${ss[1]}">${ss[0]}</span>` : ''}${ns ? `<span class="pill ${ns[1]}">${ns[0]}</span>` : ''}</span>
         </button>`).join('') || '<div class="empty"><b>No clients yet</b>Clients show up here once they\'re added.</div>'}
-    </div>`;
+    </div>
+    ${appRows.length ? `<details class="card app-members" style="margin-top:16px"><summary><span class="k">App members (${appRows.filter(c => c.active).length} active)</span></summary>
+      <p class="muted" style="font-size:12px;margin:8px 0 10px">Their plans publish automatically. They only show up in "Needs you" when something was held for your review.</p>
+      <div class="list">${appRows.map(c => `<button class="row client" data-client="${c.id}"><span style="flex:1;min-width:0"><div class="name">${esc(c.full_name || c.email)}</div><div class="dose">Lock In App${c.active ? '' : ' · inactive'}</div></span></button>`).join('')}</div></details>` : ''}`;
 }
 
 function viewCoachClient() {
@@ -1304,10 +1437,13 @@ function viewCoachClient() {
     ${intake ? `<details class="card"><summary><span class="k">Questionnaire answers</span></summary>
       <div class="answers">${Object.entries(intake.answers || {}).map(([k, v]) => `<div><span>${esc(label(k))}</span><b>${esc(Array.isArray(v) ? v.join(', ') : v)}</b></div>`).join('')}</div>
     </details>` : ''}
+    ${viewCoachCheckins(c)}
     <div class="sec" style="margin-top:18px"><h2>Program</h2>${draft && draft.status !== 'generating' ? `<span class="pill hot">Draft, not visible to client</span>` : ''}</div>
     ${programPart}
     ${viewCoachSupps(c)}
+    ${viewCoachTraining(c)}
     ${viewCoachNutrition(c)}
+    ${viewCoachFood(c)}
     ${viewCoachWeights(c)}`;
 }
 
@@ -1406,7 +1542,7 @@ function bindCoach() {
     return;
   }
   $('cBack').onclick = () => { stopPoll(); C.sel = null; C.edit = null; C.sedit = null; C.nedit = null; C.swapOpen = null; renderShell(); };
-  bindCoachSupps(); bindCoachNutrition();
+  bindCoachSupps(); bindCoachNutrition(); bindCoachCheckins();
   $('cGen') && ($('cGen').onclick = () => generate(''));
   $('cEditPub') && ($('cEditPub').onclick = async () => {
     const pub = (C.programs[C.sel] || []).find(p => p.status === 'published');
@@ -1497,7 +1633,7 @@ function protocolCard() {
       </div>` : ''}
     </div>`;
   }
-  if (S.suppIntake) return `<div class="proto"><div class="proto-head" style="cursor:default"><span><b>Your supplement protocol is being built</b><small>Zane is reviewing your answers. It'll show up here.</small></span></div></div>`;
+  if (S.suppIntake) return `<div class="proto"><div class="proto-head" style="cursor:default"><span><b>Your supplement protocol is being built</b><small>${isAppTier() ? 'Building it now. Usually about a minute.' : "Zane is reviewing your answers. It'll show up here."}</small></span></div></div>`;
   return `<div class="proto cta"><div class="proto-head" style="cursor:default"><span><b>Get your supplement protocol</b><small>8 quick questions. Zane builds a stack that fits your goals and budget.</small></span></div>
     <button class="btn btn-primary" id="suppStart" style="margin:0 16px 16px;width:calc(100% - 32px)">Start</button></div>`;
 }
@@ -1697,7 +1833,7 @@ function viewNutrition() {
   if (p) return N.view === 'shop' ? viewShopping(p) : viewMealPlan(p);
   if (S.nutIntake) return `<div class="hero-card">
       <div class="display" style="font-size:34px">Your meal plan is <span class="accent">being built.</span></div>
-      <p class="muted" style="margin-top:10px;line-height:1.55">Zane is personally reviewing your plan and shopping list. They'll show up right here once they're approved.</p></div>`;
+      ${waitingCopy('meal plan and shopping list')}</div>${foodCard()}`;
   if (!S.program || !S.protocol) return `<div class="hero-card">
       <div style="color:var(--accent)">${ICON.nutrition.replace('<svg', '<svg width="40" height="40"')}</div>
       <div class="display" style="font-size:34px;margin:12px 0 10px">Nutrition <span class="accent">unlocks next.</span></div>
@@ -1706,12 +1842,12 @@ function viewNutrition() {
         <div class="st ${S.program ? 'done' : ''}"><i>${S.program ? '✓' : '1'}</i>Training program</div>
         <div class="st ${S.protocol ? 'done' : ''}"><i>${S.protocol ? '✓' : '2'}</i>Supplement protocol</div>
         <div class="st"><i>3</i>Meal plan & shopping list</div>
-      </div></div>`;
+      </div></div>${foodCard()}`;
   return `<div class="hero-card">
       <div style="color:var(--accent)">${ICON.nutrition.replace('<svg', '<svg width="40" height="40"')}</div>
       <div class="display" style="font-size:36px;margin:12px 0 10px">Let's build <span class="accent">your meal plan.</span></div>
       <p class="muted" style="line-height:1.55;margin-bottom:22px">A weekly plan built around your goal, the foods you like, and your budget, plus a shopping list you can check off in the store.</p>
-      <button class="btn btn-primary" id="nStart">Start (about 2 min)</button></div>`;
+      <button class="btn btn-primary" id="nStart">Start (about 2 min)</button></div>${foodCard()}`;
 }
 
 function macroBar(label, val, target, unit = 'g') {
@@ -1733,6 +1869,7 @@ function viewMealPlan(p) {
         <div class="macros"><span><b>${t.protein_g}g</b>protein</span><span><b>${t.carbs_g}g</b>carbs</span><span><b>${t.fat_g}g</b>fat</span></div>
       </div>` : ''}
     </div>
+    ${foodCard()}
     <button class="shop-cta" id="nShop"><span><b>Shopping List</b><small>${N.checked.size} of ${total} checked off</small></span><span class="chev">${ICON.right}</span></button>
     <div class="daystrip">${WEEKDAYS.map(w => `<button class="dchip ${w === N.day ? 'on' : ''} ${w === todayName() ? 'today' : ''}" data-nday="${w}"><b>${w.slice(0, 3)}</b><small>${esc((week.find(x => x.day === w) || {}).template_id || '')}</small></button>`).join('')}</div>
     <div class="sec"><h2>${esc(N.day)}</h2><span class="muted" style="font-size:13px">${esc(tpl.name || '')}</span></div>
@@ -1746,6 +1883,7 @@ function viewMealPlan(p) {
             <span class="meal-txt"><small class="slot">${esc(m.slot)}</small><b>${esc(m.title)}</b>${kc ? `<small>${kc}</small>` : ''}</span>
             <span class="chev">${ICON.right}</span>
           </button>
+          ${N.day === todayName() && S.foodReady ? (() => { const lg = loggedRef(mealRef(tpl.id, i)); return `<button class="ate ${lg ? 'on' : ''}" data-ate="${esc(tpl.id)}:${i}" aria-label="${lg ? 'Remove from today' : 'I ate this'}">${lg ? '✓ Ate' : '+ Ate'}</button>`; })() : ''}
           ${open ? `<div class="day-body" ${ph ? 'style="padding-top:14px"' : ''}>
             <ul class="ing">${(m.ingredients || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
             ${m.instructions ? `<div class="ex-note" style="margin-top:8px">${esc(m.instructions)}</div>` : ''}
@@ -1788,6 +1926,7 @@ function saveShopSoon() {
 function bindNutrition() {
   if (S.tab !== 'nutrition') return;
   if (Q.on && Q.kind === 'nutrition') return bindQuestion();
+  bindFood();
   const $ = id => document.getElementById(id);
   $('nStart') && ($('nStart').onclick = () => startQuestions('nutrition', nutQuestions(), submitNutIntake));
   $('nShop') && ($('nShop').onclick = () => { N.view = 'shop'; renderShell(); window.scrollTo(0, 0); });
@@ -2153,7 +2292,10 @@ function overlayHtml() {
       <div class="edit-row"><div><div class="name">${esc(l.site)}</div><div class="dose">${esc(c ? c.name : 'Removed')} · ${whenStr(l.injected_at)}</div></div><button class="del" data-pepundo="${l.id}">Delete</button></div>`; }).join('') || '<p class="muted">No injections logged yet.</p>'}</div>`;
   if (o === 'av-setup' && A.form) inner = avSetupHtml();
   if (o === 'av-log') inner = avLogHtml();
-  const full = ['pep-setup', 'pep-form', 'pep-log', 'pep-history', 'av-setup', 'av-log'].includes(o);
+  if (o === 'ci-weekly' && CI.w) inner = weeklyHtml();
+  if (o === 'wo-log' && W.entries.length) inner = woHtml();
+  if (o === 'food-log') inner = foodLogHtml();
+  const full = ['pep-setup', 'pep-form', 'pep-log', 'pep-history', 'av-setup', 'av-log', 'ci-weekly', 'wo-log', 'food-log'].includes(o);
   return `<div class="ov-bg"></div><div class="ov ${full ? 'full' : ''}">${inner}</div>`;
 }
 
@@ -2175,7 +2317,7 @@ function bindOverlay() {
   $('pepHistory') && ($('pepHistory').onclick = () => openOverlay('pep-history'));
   $('pepSetup2') && ($('pepSetup2').onclick = () => openOverlay('pep-setup'));
   if (!S.overlay) return;
-  bindAvatarOverlay();
+  bindAvatarOverlay(); bindWeekly(); bindWorkoutOverlay(); bindFoodOverlay();
 
   $('pepYes') && ($('pepYes').onclick = () => openOverlay('pep-terms'));
   $('pepNo') && ($('pepNo').onclick = async () => { await saveSettings({ peptides_answered: true, peptides_enabled: false }); closeOverlay(); toast('Got it. You can turn it on anytime in the Me tab.'); });
@@ -2245,6 +2387,506 @@ function meInjectionCard() {
     : `<div class="v txt">Off. Track peptide or other injections and never forget which site you used last.</div>
       <button class="btn btn-ghost" id="pepTurnOn" style="margin-top:12px">Turn on injection tracker</button>`}
     <p class="muted" style="font-size:12px;margin-top:8px">Private to you. Your coach can't see it.</p></div>`;
+}
+
+/* ==========================================================
+   TIERS: who gets what
+   ========================================================== */
+const isAppTier = () => S.profile?.tier === 'app';
+const isCoached = () => S.profile?.tier === 'fitness' || S.profile?.tier === 'transformation' || S.profile?.is_coach;
+const TIER_NAME = { transformation: 'Transformation', fitness: 'Fitness', app: 'Lock In' };
+const APPLY_URL = (location.origin.includes('localhost') || DEMO ? 'https://wildertransforms.vercel.app' : location.origin) + '/#apply';
+function waitingCopy(what) {
+  return isAppTier()
+    ? `<div class="spin" style="margin:16px 0 0"></div><p class="muted" style="margin-top:12px;line-height:1.55">Building your ${what} now. Usually about a minute. It shows up here on its own.</p>`
+    : `<p class="muted" style="margin-top:10px;line-height:1.55">Zane is personally reviewing your ${what}. You'll see it right here as soon as it's approved.</p>`;
+}
+// App members: plans publish automatically, so check back every few seconds while one is being built
+let waitT = null;
+function appWaitPoll() {
+  if (!isAppTier() || waitT || DEMO && !S.user) return;
+  const waiting = (S.intake && !S.program) || (S.suppIntake && !S.protocol) || (S.nutIntake && !S.mealPlan);
+  if (!waiting) return;
+  waitT = setTimeout(async () => {
+    waitT = null;
+    try {
+      if (S.intake && !S.program) S.program = await api.program(S.user.id);
+      if (S.suppIntake && !S.protocol) S.protocol = await api.protocol(S.user.id);
+      if (S.nutIntake && !S.mealPlan) S.mealPlan = await api.mealPlan(S.user.id);
+      if (S.protocol) S.sups = await api.supplements();
+    } catch (e) {}
+    if (!S.overlay && !Q.on) renderShell(); else appWaitPoll();
+  }, 10000);
+}
+function upgradeCard() {
+  if (!isAppTier()) return '';
+  return `<div class="card upgrade">
+    <div class="k" style="color:var(--accent)">Level up</div>
+    <div class="display" style="font-size:24px;margin:8px 0">Want Zane in <span class="accent">your corner?</span></div>
+    <p class="muted" style="font-size:14px;line-height:1.5;margin:0 0 14px">Personal coaching: Zane builds and adjusts your plans himself, reads your weekly check-ins, and keeps you accountable.</p>
+    <a class="btn btn-primary" href="${APPLY_URL}" target="_blank" rel="noopener">Apply for coaching</a></div>`;
+}
+
+/* ==========================================================
+   CHECK-INS: daily Lock In + weekly check-in
+   ========================================================== */
+const CI = { draft: null, editing: false, w: null, urls: {} };
+const MOODS = ['😞', '😕', '😐', '🙂', '😄'];
+const ciDaily = d => (S.checkins || []).find(c => c.kind === 'daily' && c.check_date === d);
+const ciWeeklies = () => (S.checkins || []).filter(c => c.kind === 'weekly');
+const weeklyDue = () => { if (!isCoached() || !S.ciReady) return false; const w = ciWeeklies()[0]; return !w || w.check_date <= addDays(TODAY(), -7); };
+function lowMood() {   // today's mood is 1, or 2+ of the last 3 daily check-ins (this week) were rough
+  const t = ciDaily(TODAY()); if (t && t.mood === 1) return true;
+  const recent = (S.checkins || []).filter(c => c.kind === 'daily' && c.check_date >= addDays(TODAY(), -6)).slice(0, 3);
+  return recent.length >= 2 && recent.filter(c => c.mood && c.mood <= 2).length >= 2;
+}
+function scaleRow(k, label, val, faces) {
+  return `<div class="ci-row"><span>${label}</span><div class="ci-scale">${[1, 2, 3, 4, 5].map(n => `<button class="${val === n ? 'on' : ''}" data-ci="${k}:${n}" aria-label="${label} ${n} of 5">${faces ? MOODS[n - 1] : n}</button>`).join('')}</div></div>`;
+}
+function dailyCard() {
+  if (!S.ciReady) return '';
+  const t = ciDaily(TODAY());
+  if (t && !CI.editing) {
+    return `<div class="card ci-done"><div class="ci-done-top"><span class="ci-check">✓</span><div style="flex:1;min-width:0"><b>Locked in today</b>
+      <div class="muted" style="font-size:13px;margin-top:2px">${MOODS[(t.mood || 3) - 1]} mood · ${t.energy || '–'}/5 energy · ${t.sleep || '–'}/5 sleep</div></div>
+      <button class="link" id="ciEdit" style="font-size:12px">Edit</button></div>
+      ${t.win ? `<div class="ci-win">🏆 ${esc(t.win)}</div>` : ''}</div>${lowMood() ? supportCard() : ''}`;
+  }
+  const d = CI.draft || (CI.draft = { mood: t?.mood || 0, energy: t?.energy || 0, sleep: t?.sleep || 0, win: t?.win || '' });
+  return `<div class="card ci-card">
+    <div class="k" style="color:var(--accent)">Daily Lock In</div>
+    <div style="font-weight:700;margin:6px 0 12px">How are you, honestly?</div>
+    ${scaleRow('mood', 'Mood', d.mood, true)}${scaleRow('energy', 'Energy', d.energy)}${scaleRow('sleep', 'Sleep', d.sleep)}
+    <input class="field" id="ciWin" maxlength="200" placeholder="One win today (optional)" value="${esc(d.win)}" style="margin-top:12px;padding:12px 14px;font-size:15px" />
+    <div class="err" id="ciErr" style="margin-top:8px"></div>
+    <button class="btn btn-primary" id="ciSave" style="margin-top:10px;padding:13px">Lock In</button></div>`;
+}
+function supportCard() {
+  return `<div class="card support">
+    <b>Rough stretch? You don't have to carry it alone.</b>
+    <p class="muted" style="font-size:13px;line-height:1.55;margin:6px 0 10px">Talk to someone you trust${isCoached() ? ', or message Zane' : ''}. If you're struggling or thinking about hurting yourself, call or text <b style="color:var(--text)">988</b> (Suicide &amp; Crisis Lifeline, US) any time. In an emergency, call 911.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><a class="btn btn-ghost" href="tel:988" style="padding:11px;font-size:14px">Call 988</a><a class="btn btn-ghost" href="sms:988" style="padding:11px;font-size:14px">Text 988</a></div></div>`;
+}
+function weeklyCards() {
+  if (!S.ciReady) return '';
+  let out = '';
+  const replied = ciWeeklies().find(c => c.coach_reply && !c.reply_seen_at);
+  if (replied) out += `<div class="card reply"><div class="k" style="color:var(--accent)">💬 Zane replied to your check-in</div>
+      <div style="margin-top:8px;line-height:1.55;white-space:pre-wrap">${esc(replied.coach_reply)}</div>
+      <button class="btn btn-ghost" data-seen="${replied.id}" style="margin-top:12px;padding:11px;font-size:14px">Got it</button></div>`;
+  if (weeklyDue()) out += `<div class="card weekly-cta"><div><b>Weekly check-in</b><div class="muted" style="font-size:13px;margin-top:3px">2 minutes. Zane reads every one.</div></div>
+      <button class="btn btn-primary" id="wkStart" style="width:auto;padding:11px 16px;font-size:14px">Start</button></div>`;
+  return out;
+}
+function bindCheckins() {
+  const $ = id => document.getElementById(id);
+  document.querySelectorAll('[data-ci]').forEach(b => b.onclick = () => {
+    const [k, v] = b.dataset.ci.split(':'); CI.draft[k] = +v;
+    b.parentElement.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    if (navigator.vibrate) navigator.vibrate(6);
+  });
+  $('ciWin') && ($('ciWin').oninput = e => { CI.draft.win = e.target.value; });
+  $('ciEdit') && ($('ciEdit').onclick = () => { CI.editing = true; CI.draft = null; renderShell(); });
+  $('ciSave') && ($('ciSave').onclick = async () => {
+    const d = CI.draft;
+    if (!d.mood || !d.energy || !d.sleep) { $('ciErr').textContent = 'Tap a number for mood, energy and sleep.'; $('ciErr').style.display = 'block'; return; }
+    $('ciSave').disabled = true;
+    const first = !ciDaily(TODAY());
+    try {
+      const row = await api.saveCheckin({ kind: 'daily', check_date: TODAY(), mood: d.mood, energy: d.energy, sleep: d.sleep, win: d.win.trim().slice(0, 200) || null });
+      S.checkins = [row, ...S.checkins.filter(c => !(c.kind === 'daily' && c.check_date === TODAY()))];
+      CI.editing = false; CI.draft = null;
+      if (navigator.vibrate) navigator.vibrate(12);
+      renderShell();
+      if (first) { const n = ciStreak(); toast(n > 1 ? `Locked in. ${n} days in a row 🔒` : 'Locked in 🔒'); if ([7, 30, 100].includes(n)) queueCelebration({ type: 'burst', title: `${n}-day Lock In`, sub: 'Showing up for yourself, every day.' }); }
+    } catch (e) { $('ciSave').disabled = false; $('ciErr').textContent = "Couldn't save. Check your connection."; $('ciErr').style.display = 'block'; }
+  });
+  $('wkStart') && ($('wkStart').onclick = () => { CI.w = { week: 0, workouts: String(woCountSince(addDays(TODAY(), -6))), nutrition: 0, win: '', hard: '', need: '', files: [] }; openOverlay('ci-weekly'); });
+  document.querySelectorAll('[data-seen]').forEach(b => b.onclick = async () => {
+    const c = S.checkins.find(x => x.id === b.dataset.seen); if (c) c.reply_seen_at = new Date().toISOString(); renderShell();
+    try { await api.markReplySeen(b.dataset.seen); } catch (e) {}
+  });
+}
+function ciStreak() { let n = 0, d = TODAY(); while (ciDaily(d) && n < 999) { n++; d = addDays(d, -1); } return n; }
+
+// ---- Weekly check-in overlay ----
+function weeklyHtml() {
+  const w = CI.w, gentle = avGentle();
+  const ten = (k, v) => `<div class="ci-ten">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(n => `<button class="${v === n ? 'on' : ''}" data-wk="${k}:${n}">${n}</button>`).join('')}</div>`;
+  return `
+    <div class="ov-top"><div class="display ov-title" style="margin:0">Weekly <span class="accent">check-in</span></div><button class="link" id="wkClose">Close</button></div>
+    <label class="lbl">How was your week overall?</label>${ten('week', w.week)}
+    <label class="lbl">Workouts you got in this week</label>
+    <input class="field" id="wkWorkouts" type="number" inputmode="numeric" min="0" max="14" value="${esc(w.workouts)}" />
+    <label class="lbl">How closely did you follow your plan?</label>${ten('nutrition', w.nutrition)}
+    <label class="lbl">Biggest win this week</label>
+    <textarea class="field" id="wkWin" rows="2" maxlength="600" placeholder="Big or small, it counts.">${esc(w.win)}</textarea>
+    <label class="lbl">What was hardest?</label>
+    <textarea class="field" id="wkHard" rows="2" maxlength="600" placeholder="Be honest. That's how Zane can help.">${esc(w.hard)}</textarea>
+    <label class="lbl">Anything you need from Zane? <span style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></label>
+    <textarea class="field" id="wkNeed" rows="2" maxlength="600" placeholder="Questions, changes, anything.">${esc(w.need)}</textarea>
+    ${gentle ? '' : `<label class="lbl">Progress photos <span style="text-transform:none;letter-spacing:0;font-weight:500">(optional, up to 3)</span></label>
+    <div class="wk-photos">${w.files.map((f, i) => `<div class="wk-ph"><img src="${f.url}" alt=""/><button data-wkrm="${i}" aria-label="Remove">×</button></div>`).join('')}
+      ${w.files.length < 3 ? `<label class="wk-add"><input type="file" accept="image/*" id="wkFile" hidden />+ Photo</label>` : ''}</div>
+    <p class="muted" style="font-size:12px;margin-top:6px">Front, side and back, same spot and lighting each week. Only you and Zane can see them.</p>`}
+    <div class="err" id="err"></div>
+    <button class="btn btn-primary" id="wkSend" style="margin-top:14px">Send to Zane</button>`;
+}
+async function shrinkImage(file, max = 1280) {   // phone photos are huge; resize before upload
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
+  const sc = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+  const cv = document.createElement('canvas'); cv.width = Math.round(img.naturalWidth * sc); cv.height = Math.round(img.naturalHeight * sc);
+  cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+  return await new Promise(r => cv.toBlob(r, 'image/jpeg', .82));
+}
+function bindWeekly() {
+  if (S.overlay !== 'ci-weekly' || !CI.w) return;
+  const $ = id => document.getElementById(id), w = CI.w;
+  const keep = () => { w.workouts = $('wkWorkouts').value; w.win = $('wkWin').value; w.hard = $('wkHard').value; w.need = $('wkNeed').value; };
+  $('wkClose').onclick = () => { keep(); closeOverlay(); };
+  document.querySelectorAll('[data-wk]').forEach(b => b.onclick = () => { const [k, v] = b.dataset.wk.split(':'); w[k] = +v; b.parentElement.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); });
+  $('wkFile') && ($('wkFile').onchange = async e => {
+    const f = e.target.files[0]; if (!f) return; keep();
+    try { const blob = await shrinkImage(f); w.files.push({ blob, url: URL.createObjectURL(blob) }); } catch (err) { toast("Couldn't read that photo."); }
+    renderShell();
+  });
+  document.querySelectorAll('[data-wkrm]').forEach(b => b.onclick = () => { keep(); w.files.splice(+b.dataset.wkrm, 1); renderShell(); });
+  $('wkSend').onclick = async () => {
+    keep();
+    if (!w.week || !w.nutrition) return renderErr('Rate your week and how you followed your plan.');
+    if (!w.win.trim() || !w.hard.trim()) return renderErr('Fill in your biggest win and what was hardest.');
+    $('wkSend').disabled = true; $('wkSend').textContent = w.files.length ? 'Uploading photos…' : 'Sending…';
+    try {
+      const stamp = Date.now(), photos = [];
+      for (let i = 0; i < w.files.length; i++) photos.push(await api.uploadCheckinPhoto(w.files[i].blob, `${TODAY()}-${stamp}-${i + 1}.jpg`));
+      const row = await api.saveCheckin({ kind: 'weekly', check_date: TODAY(), answers: { week: w.week, workouts: Number(w.workouts) || 0, nutrition: w.nutrition, win: w.win.trim(), hard: w.hard.trim(), need: w.need.trim() }, photos });
+      S.checkins = [row, ...S.checkins.filter(c => c.id !== row.id)];
+      api.notifyCheckin(row.id);
+      CI.w = null; closeOverlay();
+      queueCelebration({ type: 'burst', title: 'Check-in sent', sub: "Zane will read it and reply here." });
+    } catch (e) { $('wkSend').disabled = false; $('wkSend').textContent = 'Send to Zane'; renderErr(/bucket|storage/i.test(e.message || '') ? "Photos couldn't upload. Run the phase 10 SQL, or send without photos." : "Couldn't send. Check your connection."); }
+  };
+}
+
+// ---- Coach: a client's check-ins ----
+function viewCoachCheckins(c) {
+  if (!C.ciReady) return '';
+  const all = (C.checkins[c.id] || []), daily = all.filter(x => x.kind === 'daily').slice(0, 7), weekly = all.filter(x => x.kind === 'weekly').slice(0, 4);
+  const fmt = s => new Date(s + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+  return `<div class="sec" style="margin-top:18px"><h2>Check-ins</h2>${weekly.some(x => !x.coach_reply) ? '<span class="pill hot">Needs reply</span>' : ''}</div>
+    ${daily.length ? `<div class="card"><div class="k">Daily Lock In (last 7)</div><div class="ci-table">${daily.map(d => `<div><span>${fmt(d.check_date)}</span><span>${MOODS[(d.mood || 3) - 1]}</span><span>⚡${d.energy || '–'}</span><span>😴${d.sleep || '–'}</span><span class="w">${esc(d.win || '')}</span></div>`).join('')}</div></div>` : ''}
+    ${weekly.map(wk => { const a = wk.answers || {}; return `<div class="card wk-card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><b>Week of ${fmt(wk.check_date)}</b><span class="pill ${wk.coach_reply ? 'good' : 'hot'}">${wk.coach_reply ? 'Replied' : 'New'}</span></div>
+      <div class="ex-meta" style="margin-top:8px"><span>Week ${esc(a.week)}/10</span><span>${esc(a.workouts)} workouts</span><span>On plan ${esc(a.nutrition)}/10</span></div>
+      <div class="answers"><div><span>Biggest win</span><b>${esc(a.win || '–')}</b></div><div><span>Hardest</span><b>${esc(a.hard || '–')}</b></div>${a.need ? `<div><span>Needs from you</span><b>${esc(a.need)}</b></div>` : ''}</div>
+      ${(wk.photos || []).length ? `<div class="wk-photos" style="margin-top:10px">${wk.photos.map(p => `<a class="wk-ph" data-ciph="${esc(p)}" target="_blank" rel="noopener"><img alt="Progress photo"/></a>`).join('')}</div>` : ''}
+      ${wk.coach_reply ? `<div class="notice" style="margin-top:12px"><b>Your reply</b><br>${esc(wk.coach_reply)}</div>`
+        : `<textarea class="field" id="rep-${wk.id}" rows="3" style="margin-top:12px" placeholder="Reply to ${esc((c.full_name || '').split(' ')[0] || 'them')}…"></textarea><button class="btn btn-primary" data-reply="${wk.id}" style="margin-top:8px;padding:12px">Send reply</button>`}
+    </div>`; }).join('') || (daily.length ? '' : `<div class="empty"><b>No check-ins yet</b>They show up here once they start their Daily Lock In.</div>`)}`;
+}
+async function hydrateCiPhotos() {
+  const els = [...document.querySelectorAll('[data-ciph]')]; if (!els.length) return;
+  const need = els.map(e => e.dataset.ciph).filter(p => !CI.urls[p]);
+  if (need.length) { try { const urls = await api.photoUrls(need); need.forEach((p, i) => { CI.urls[p] = urls[i]; }); } catch (e) { return; } }
+  els.forEach(e => { const u = CI.urls[e.dataset.ciph]; if (u) { e.href = u; e.querySelector('img').src = u; } });
+}
+function bindCoachCheckins() {
+  hydrateCiPhotos();
+  document.querySelectorAll('[data-reply]').forEach(b => b.onclick = async () => {
+    const id = b.dataset.reply, txt = (document.getElementById('rep-' + id).value || '').trim();
+    if (!txt) return toast('Write a reply first.');
+    b.disabled = true;
+    try {
+      await api.coachReply(id, txt);
+      Object.values(C.checkins).flat().forEach(x => { if (x.id === id) Object.assign(x, { coach_reply: txt, replied_at: new Date().toISOString() }); });
+      toast('Reply sent. They\'ll see it on their Today tab.'); renderShell();
+    } catch (e) { b.disabled = false; toast("Couldn't send the reply."); }
+  });
+}
+
+/* ==========================================================
+   WORKOUT LOGGING + PRs
+   ========================================================== */
+const WO_DRAFT = () => 'wt-wo-draft-' + (S.user?.id || '');
+const W = { day: null, entries: [], started: 0 };
+const exKey = n => String(n || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const e1rm = (w, r) => (w > 0 ? w * (1 + r / 30) : r);   // estimated 1-rep max; bodyweight moves use reps
+const woCountSince = since => (S.workouts || []).filter(w => w.log_date >= since).length;
+function lastSets(name) {
+  const k = exKey(name);
+  for (const w of S.workouts || []) { const e = (w.entries || []).find(x => exKey(x.name) === k); if (e && e.sets?.length) return { date: w.log_date, sets: e.sets }; }
+  return null;
+}
+function bests(list = S.workouts || []) {   // best set ever per exercise
+  const b = {};
+  for (const w of list) for (const e of w.entries || []) for (const st of e.sets || []) {
+    const k = exKey(e.name), v = e1rm(+st.w || 0, +st.r || 0);
+    if (!b[k] || v > b[k].v) b[k] = { v, w: +st.w || 0, r: +st.r || 0, name: e.name, date: w.log_date };
+  }
+  return b;
+}
+const setTxt = st => (+st.w ? `${+st.w}×${+st.r}` : `${+st.r} reps`);
+function startWorkout(dayIdx) {
+  const day = (S.program?.data?.days || [])[dayIdx]; if (!day) return;
+  let saved = null; try { saved = JSON.parse(localStorage.getItem(WO_DRAFT()) || 'null'); } catch (e) {}
+  if (saved && saved.dayName === day.name && Date.now() - saved.started < 6 * 3600e3) { Object.assign(W, { day: dayIdx, entries: saved.entries, started: saved.started }); toast('Picked up where you left off'); }
+  else Object.assign(W, { day: dayIdx, started: Date.now(), entries: (day.exercises || []).map(x => ({ name: x.name, target: [x.sets && `${x.sets} × ${x.reps || ''}`, x.rir !== '' && x.rir != null ? `RIR ${x.rir}` : ''].filter(Boolean).join(' · '), sets: Array.from({ length: Math.min(10, Math.max(1, parseInt(x.sets) || 3)) }, () => ({ w: '', r: '' })) })) });
+  openOverlay('wo-log');
+}
+function saveWoDraft() { try { localStorage.setItem(WO_DRAFT(), JSON.stringify({ dayName: (S.program?.data?.days || [])[W.day]?.name, started: W.started, entries: W.entries })); } catch (e) {} }
+function woHtml() {
+  const day = (S.program?.data?.days || [])[W.day] || {};
+  return `
+    <div class="ov-top"><div style="min-width:0"><div class="k" style="color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase">Workout</div><div class="display" style="font-size:22px;line-height:1.05;margin-top:4px">${esc(day.name || 'Workout')}</div></div><button class="link" id="woClose">Close</button></div>
+    ${W.entries.map((e, ei) => { const last = lastSets(e.name); return `<div class="wo-ex">
+      <div class="wo-head"><b>${esc(e.name)}</b>${e.target ? `<small>${esc(e.target)}</small>` : ''}</div>
+      ${last ? `<div class="wo-last">Last time: ${last.sets.map(setTxt).join(', ')}</div>` : ''}
+      ${e.sets.map((st, si) => { const ph = last?.sets[si] || last?.sets[last.sets.length - 1]; return `<div class="wo-set"><span>${si + 1}</span>
+        <input class="field" inputmode="decimal" type="number" step="0.5" min="0" placeholder="${ph && +ph.w ? +ph.w : 'lb'}" value="${esc(st.w)}" data-wo="${ei}:${si}:w" aria-label="Set ${si + 1} weight" />
+        <i>lb ×</i>
+        <input class="field" inputmode="numeric" type="number" min="0" max="200" placeholder="${ph ? +ph.r : 'reps'}" value="${esc(st.r)}" data-wo="${ei}:${si}:r" aria-label="Set ${si + 1} reps" /></div>`; }).join('')}
+      <div class="wo-actions"><button class="link" data-woadd="${ei}">+ Set</button>${e.sets.length > 1 ? `<button class="link" data-wodel="${ei}" style="color:var(--muted)">− Set</button>` : ''}</div>
+    </div>`; }).join('')}
+    <div class="err" id="err"></div>
+    <button class="btn btn-primary" id="woFinish" style="margin-top:6px">Finish workout</button>
+    <p class="muted" style="font-size:12px;text-align:center;margin-top:8px">Blank sets are skipped. Leave weight empty for bodyweight moves.</p>`;
+}
+function bindWorkoutOverlay() {
+  if (S.overlay !== 'wo-log') return;
+  const $ = id => document.getElementById(id);
+  $('woClose').onclick = () => { saveWoDraft(); closeOverlay(); toast('Saved. Tap Start workout to keep going.'); };
+  document.querySelectorAll('[data-wo]').forEach(inp => inp.oninput = () => { const [ei, si, f] = inp.dataset.wo.split(':'); W.entries[+ei].sets[+si][f] = inp.value; saveWoDraft(); });
+  const re = () => { const y = document.querySelector('.ov')?.scrollTop; renderShell(); const ov = document.querySelector('.ov'); if (ov && y != null) ov.scrollTop = y; };
+  document.querySelectorAll('[data-woadd]').forEach(b => b.onclick = () => { const e = W.entries[+b.dataset.woadd]; if (e.sets.length < 12) e.sets.push({ w: e.sets[e.sets.length - 1]?.w || '', r: '' }); saveWoDraft(); re(); });
+  document.querySelectorAll('[data-wodel]').forEach(b => b.onclick = () => { W.entries[+b.dataset.wodel].sets.pop(); saveWoDraft(); re(); });
+  $('woFinish').onclick = async () => {
+    const entries = W.entries.map(e => ({ name: e.name, sets: e.sets.filter(st => +st.r > 0).map(st => ({ w: Math.max(0, Math.round((+st.w || 0) * 2) / 2), r: Math.min(200, Math.round(+st.r)) })) })).filter(e => e.sets.length);
+    if (!entries.length) return renderErr('Log at least one set (enter your reps).');
+    $('woFinish').disabled = true;
+    const before = bests();
+    try {
+      const row = await api.logWorkout({ log_date: TODAY(), day_name: (S.program?.data?.days || [])[W.day]?.name || 'Workout', entries });
+      S.workouts = [row, ...(S.workouts || [])];
+      try { localStorage.removeItem(WO_DRAFT()); } catch (e) {}
+      closeOverlay();
+      const prs = [];
+      for (const e of entries) {
+        const k = exKey(e.name), top = e.sets.reduce((a, st) => (e1rm(st.w, st.r) > e1rm(a.w, a.r) ? st : a), e.sets[0]);
+        if (before[k] && e1rm(top.w, top.r) > before[k].v + 0.01) prs.push({ name: e.name, set: top });
+      }
+      const vol = entries.reduce((n, e) => n + e.sets.reduce((m, st) => m + st.w * st.r, 0), 0);
+      if (navigator.vibrate) navigator.vibrate([12, 40, 12]);
+      if (prs.length) {
+        prs.slice(0, 3).forEach(p => queueCelebration({ type: 'burst', title: 'New PR 🏆', sub: `${p.name}: ${setTxt(p.set)}` }));
+        if (prs.length > 3) toast(`+${prs.length - 3} more PRs`);
+      } else queueCelebration({ type: 'burst', title: 'Workout logged', sub: vol ? `${Math.round(vol).toLocaleString()} lb moved. Locked in.` : 'Locked in.' });
+    } catch (e) { $('woFinish').disabled = false; renderErr("Couldn't save. Your sets are kept, so try again."); }
+  };
+}
+// Program tab: PRs + recent workouts
+function trainingLogHtml() {
+  if (!S.woReady) return '';
+  const ws = S.workouts || [];
+  if (!ws.length) return `<div class="card" style="margin-top:16px"><div class="k">Training log</div><div class="v txt" style="font-size:15px">Open a training day and tap <b>Start workout</b> to log your sets. You'll see last time's numbers and get hyped when you hit a PR.</div></div>`;
+  const b = Object.values(bests()).sort((x, y) => (x.date < y.date ? 1 : -1)).slice(0, 6);
+  const fmt = s => new Date(s + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+  return `<div class="sec" style="margin-top:20px"><h2>Personal records</h2><span class="muted" style="font-size:13px">${woCountSince(addDays(TODAY(), -27))} workouts in 4 weeks</span></div>
+    <div class="pr-grid">${b.map(p => `<div class="pr"><small>${esc(p.name)}</small><b>${setTxt(p)}</b><span>${fmt(p.date)}</span></div>`).join('')}</div>
+    <div class="sec" style="margin-top:18px"><h2>Recent workouts</h2></div>
+    <div class="list">${ws.slice(0, 5).map(w => `<details class="card wo-hist"><summary><span><b>${esc(w.day_name || 'Workout')}</b><small>${fmt(w.log_date)} · ${(w.entries || []).reduce((n, e) => n + e.sets.length, 0)} sets</small></span></summary>
+      <div class="answers">${(w.entries || []).map(e => `<div><span>${esc(e.name)}</span><b>${e.sets.map(setTxt).join(', ')}</b></div>`).join('')}</div>
+      <button class="link" data-wodelete="${w.id}" style="margin-top:12px;font-size:12px;color:var(--muted)">Delete this workout</button></details>`).join('')}</div>`;
+}
+function bindTrainingLog() {
+  document.querySelectorAll('[data-wostart]').forEach(b => b.onclick = e => { e.stopPropagation(); startWorkout(+b.dataset.wostart); });
+  document.querySelectorAll('[data-wodelete]').forEach(b => b.onclick = async () => {
+    if (!confirm('Delete this workout? PRs from it go away too.')) return;
+    try { await api.deleteWorkout(b.dataset.wodelete); S.workouts = S.workouts.filter(w => w.id !== b.dataset.wodelete); renderShell(); } catch (e) { toast("Couldn't delete it."); }
+  });
+}
+// Coach: training summary for a client
+function viewCoachTraining(c) {
+  if (!C.woReady) return '';
+  const ws = C.workouts[c.id] || [];
+  const fmt = s => new Date(s + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+  if (!ws.length) return `<div class="sec" style="margin-top:18px"><h2>Training log</h2></div><div class="empty"><b>No workouts logged yet</b>They log sets from the Program tab.</div>`;
+  const b = Object.values(bests(ws)).sort((x, y) => (x.date < y.date ? 1 : -1)).slice(0, 4);
+  return `<div class="sec" style="margin-top:18px"><h2>Training log</h2><span class="pill">${ws.filter(w => w.log_date >= addDays(TODAY(), -13)).length} in 2 weeks</span></div>
+    <div class="card"><div class="k">Last workout</div><div class="v" style="word-break:normal">${esc(ws[0].day_name || 'Workout')} <span class="muted" style="font-size:13px;font-weight:500">${fmt(ws[0].log_date)}</span></div>
+      <div class="answers">${(ws[0].entries || []).map(e => `<div><span>${esc(e.name)}</span><b>${e.sets.map(setTxt).join(', ')}</b></div>`).join('')}</div>
+      ${b.length ? `<div class="k" style="margin-top:14px">Best lifts (last 30 days)</div><div class="ex-meta" style="flex-wrap:wrap;margin-top:6px">${b.map(p => `<span>${esc(p.name)} ${setTxt(p)}</span>`).join('')}</div>` : ''}
+    </div>`;
+}
+
+/* ==========================================================
+   FOOD + MACRO LOGGING
+   ========================================================== */
+const F = { tab: 'plan', custom: { name: '', kcal: '', protein: '', carbs: '', fat: '', servings: '1' } };
+const foodGentle = () => avGentle() || !!S.mealPlan?.data?.gentle;   // eating-disorder history → no numbers, ever
+const foodsOn = d => (S.foods || []).filter(f => f.log_date === d);
+const fNum = v => { const n = parseFloat(v); return Number.isFinite(n) && n >= 0 ? Math.round(n * 10) / 10 : null; };
+function foodTotals(list) {
+  return list.reduce((t, f) => { const s = +f.servings || 1; t.kcal += (+f.kcal || 0) * s; t.protein += (+f.protein || 0) * s; t.carbs += (+f.carbs || 0) * s; t.fat += (+f.fat || 0) * s; return t; }, { kcal: 0, protein: 0, carbs: 0, fat: 0 });
+}
+const mealRef = (tplId, i) => `${S.mealPlan?.id || 'x'}:${tplId}:${i}`;
+const loggedRef = ref => foodsOn(TODAY()).find(f => f.meal_ref === ref);
+function foodCard() {
+  if (!S.foodReady) return '';
+  const list = foodsOn(TODAY()), g = foodGentle(), t = S.mealPlan?.data?.targets;
+  if (g) return `<div class="card food-card"><div class="food-top"><div><div class="k">Meals today</div><div class="v" style="word-break:normal">${list.length ? list.length + ' checked off' : 'Nothing checked off yet'}</div></div><button class="btn btn-primary" id="foodOpen" style="width:auto;padding:10px 14px;font-size:14px">+ Log a meal</button></div>
+    ${list.length ? `<div class="food-list">${list.map(f => `<div class="food-row"><span>✓ ${esc(f.name)}</span><button data-fdel="${f.id}" aria-label="Remove">×</button></div>`).join('')}</div>` : ''}</div>`;
+  const tot = foodTotals(list);
+  return `<div class="card food-card">
+    <div class="food-top"><div><div class="k">Today's food</div><div class="v" style="word-break:normal">${Math.round(tot.kcal).toLocaleString()} <small class="muted" style="font-size:13px;font-weight:500">${t?.calories ? `/ ${t.calories.toLocaleString()} cal` : 'cal'}</small></div></div>
+      <button class="btn btn-primary" id="foodOpen" style="width:auto;padding:10px 14px;font-size:14px">+ Log food</button></div>
+    <div style="margin-top:10px">${macroBar('Protein', tot.protein, t?.protein_g)}${macroBar('Carbs', tot.carbs, t?.carbs_g)}${macroBar('Fat', tot.fat, t?.fat_g)}</div>
+    ${list.length ? `<details class="food-det"><summary class="muted">${list.length} item${list.length > 1 ? 's' : ''} logged</summary><div class="food-list">${list.map(f => `<div class="food-row"><span>${esc(f.name)}${+f.servings !== 1 ? ` ×${+f.servings}` : ''}<small>${Math.round((+f.kcal || 0) * (+f.servings || 1))} cal · ${Math.round((+f.protein || 0) * (+f.servings || 1))}g P</small></span><button data-fdel="${f.id}" aria-label="Remove">×</button></div>`).join('')}</div></details>` : ''}
+  </div>`;
+}
+function planMeals() {   // every meal in their plan, de-duplicated by title
+  const seen = new Set(), out = [];
+  for (const t of S.mealPlan?.data?.day_templates || []) (t.meals || []).forEach((m, i) => { const k = normName(m.title); if (!seen.has(k)) { seen.add(k); out.push({ m, ref: mealRef(t.id, i) }); } });
+  return out;
+}
+function recentFoods() {
+  const seen = new Set(), out = [];
+  for (const f of (S.foods || []).slice().reverse()) { const k = normName(f.name); if (!seen.has(k)) { seen.add(k); out.push(f); } if (out.length >= 25) break; }
+  return out;
+}
+function foodLogHtml() {
+  const g = foodGentle(), plan = planMeals(), rec = recentFoods(), c = F.custom;
+  if (!plan.length && F.tab === 'plan') F.tab = rec.length && !g ? 'recent' : 'custom';
+  const tabs = [plan.length && ['plan', 'My plan'], !g && rec.length && ['recent', 'Recent'], ['custom', g ? 'Other meal' : 'Custom']].filter(Boolean);
+  const kc = x => (g ? '' : `<small>${Math.round(+x.kcal || +x.calories || 0)} cal · ${Math.round(+x.protein || +x.protein_g || 0)}g P</small>`);
+  return `
+    <div class="ov-top"><div class="display ov-title" style="margin:0">Log <span class="accent">${g ? 'a meal' : 'food'}</span></div><button class="link" id="fClose">Done</button></div>
+    ${tabs.length > 1 ? `<div class="seg ${tabs.length === 3 ? 'seg3' : ''}">${tabs.map(([k, l]) => `<button class="${F.tab === k ? 'on' : ''}" data-ftab="${k}">${l}</button>`).join('')}</div>` : ''}
+    ${F.tab === 'plan' ? `<div class="list" style="margin-top:12px">${plan.map(({ m, ref }) => `<button class="row f-pick" data-fplan="${esc(ref)}"><span style="flex:1;min-width:0"><div class="name">${esc(m.title)}</div><div class="dose">${esc(m.slot || '')}${g ? '' : ` · ${Math.round(m.calories || 0)} cal · ${Math.round(m.protein_g || 0)}g P`}</div></span><span class="f-plus">${loggedRef(ref) ? '✓' : '+'}</span></button>`).join('')}</div>` : ''}
+    ${F.tab === 'recent' ? `<div class="list" style="margin-top:12px">${rec.map(f => `<button class="row f-pick" data-frec="${f.id}"><span style="flex:1;min-width:0"><div class="name">${esc(f.name)}</div><div class="dose">${kc(f).replace(/<\/?small>/g, '')}</div></span><span class="f-plus">+</span></button>`).join('')}</div>` : ''}
+    ${F.tab === 'custom' ? `
+      <label class="lbl">What did you eat?</label><input class="field" id="fName" maxlength="120" placeholder="${g ? 'e.g. Chicken and rice' : 'e.g. Chipotle bowl'}" value="${esc(c.name)}" />
+      ${g ? '' : `<div class="f-grid">
+        <div><label class="lbl">Calories</label><input class="field" id="fKcal" type="number" inputmode="decimal" min="0" placeholder="0" value="${esc(c.kcal)}" /></div>
+        <div><label class="lbl">Protein (g)</label><input class="field" id="fP" type="number" inputmode="decimal" min="0" placeholder="0" value="${esc(c.protein)}" /></div>
+        <div><label class="lbl">Carbs (g)</label><input class="field" id="fC" type="number" inputmode="decimal" min="0" placeholder="0" value="${esc(c.carbs)}" /></div>
+        <div><label class="lbl">Fat (g)</label><input class="field" id="fF" type="number" inputmode="decimal" min="0" placeholder="0" value="${esc(c.fat)}" /></div></div>
+      <label class="lbl">Servings</label><input class="field" id="fServ" type="number" inputmode="decimal" min="0.25" step="0.25" value="${esc(c.servings)}" />
+      <p class="muted" style="font-size:12px;margin-top:8px">Tip: the nutrition label or the restaurant's website has these numbers. Close enough is good enough.</p>`}
+      <div class="err" id="err"></div>
+      <button class="btn btn-primary" id="fSave" style="margin-top:12px">Log it</button>` : ''}`;
+}
+async function logFoodRow(row, msg) {
+  try {
+    const r = await api.logFood({ log_date: TODAY(), servings: 1, ...row });
+    S.foods = [...(S.foods || []), r];
+    if (navigator.vibrate) navigator.vibrate(8);
+    toast(msg || `Logged ${row.name}`);
+    const all = foodsOn(TODAY()), t = S.mealPlan?.data?.targets;
+    if (t?.protein_g && !foodGentle()) {   // one hype moment when they hit protein for the day
+      const before = foodTotals(all.slice(0, -1)).protein, now = foodTotals(all).protein;
+      if (before < t.protein_g && now >= t.protein_g) queueCelebration({ type: 'burst', title: 'Protein goal hit', sub: `${Math.round(now)}g today. That's how you build.` });
+    }
+    return r;
+  } catch (e) { toast(/food_logs/.test(e.message || '') ? 'Run the phase 10 SQL first.' : "Couldn't log it. Check your connection."); return null; }
+}
+async function toggleMealLog(ref, m) {
+  const had = loggedRef(ref);
+  if (had) { try { await api.deleteFood(had.id); S.foods = S.foods.filter(f => f.id !== had.id); toast('Removed'); } catch (e) { toast("Couldn't remove it."); } return; }
+  const g = foodGentle();
+  await logFoodRow({ name: m.title, meal_ref: ref, kcal: g ? null : fNum(m.calories), protein: g ? null : fNum(m.protein_g), carbs: g ? null : fNum(m.carbs_g), fat: g ? null : fNum(m.fat_g) });
+}
+function bindFood() {
+  const $ = id => document.getElementById(id);
+  $('foodOpen') && ($('foodOpen').onclick = () => { F.tab = 'plan'; openOverlay('food-log'); });
+  document.querySelectorAll('[data-fdel]').forEach(b => b.onclick = async () => {
+    try { await api.deleteFood(b.dataset.fdel); S.foods = S.foods.filter(f => f.id !== b.dataset.fdel); renderShell(); } catch (e) { toast("Couldn't remove it."); }
+  });
+  document.querySelectorAll('[data-ate]').forEach(b => b.onclick = async e => {
+    e.stopPropagation();
+    const [tplId, i] = b.dataset.ate.split(':'), tpl = (S.mealPlan?.data?.day_templates || []).find(t => t.id === tplId);
+    const m = tpl?.meals?.[+i]; if (!m) return;
+    b.disabled = true; await toggleMealLog(mealRef(tplId, +i), m); const y = window.scrollY; renderShell(); window.scrollTo(0, y);
+  });
+}
+function bindFoodOverlay() {
+  if (S.overlay !== 'food-log') return;
+  const $ = id => document.getElementById(id), c = F.custom;
+  const keep = () => { if ($('fName')) c.name = $('fName').value; if ($('fKcal')) { c.kcal = $('fKcal').value; c.protein = $('fP').value; c.carbs = $('fC').value; c.fat = $('fF').value; c.servings = $('fServ').value; } };
+  $('fClose').onclick = () => { keep(); closeOverlay(); };
+  document.querySelectorAll('[data-ftab]').forEach(b => b.onclick = () => { keep(); F.tab = b.dataset.ftab; renderShell(); });
+  document.querySelectorAll('[data-fplan]').forEach(b => b.onclick = async () => {
+    const hit = planMeals().find(x => x.ref === b.dataset.fplan); if (!hit) return;
+    b.disabled = true; await toggleMealLog(hit.ref, hit.m); renderShell();
+  });
+  document.querySelectorAll('[data-frec]').forEach(b => b.onclick = async () => {
+    const f = (S.foods || []).find(x => x.id === b.dataset.frec); if (!f) return;
+    b.disabled = true; await logFoodRow({ name: f.name, kcal: f.kcal, protein: f.protein, carbs: f.carbs, fat: f.fat, servings: f.servings || 1 }); renderShell();
+  });
+  $('fSave') && ($('fSave').onclick = async () => {
+    keep();
+    if (!c.name.trim()) return renderErr('Give it a name.');
+    const g = foodGentle(), serv = fNum(c.servings) || 1;
+    if (!g && [c.kcal, c.protein, c.carbs, c.fat].some(v => v !== '' && fNum(v) == null)) return renderErr('Numbers only for calories and macros.');
+    if (!g && (fNum(c.kcal) > 10000 || [c.protein, c.carbs, c.fat].some(v => fNum(v) > 1000))) return renderErr('Those numbers look too high. Check them.');
+    $('fSave').disabled = true;
+    const r = await logFoodRow({ name: c.name.trim().slice(0, 120), kcal: g ? null : fNum(c.kcal), protein: g ? null : fNum(c.protein), carbs: g ? null : fNum(c.carbs), fat: g ? null : fNum(c.fat), servings: g ? 1 : Math.min(20, serv) });
+    if (r) { F.custom = { name: '', kcal: '', protein: '', carbs: '', fat: '', servings: '1' }; renderShell(); } else $('fSave').disabled = false;
+  });
+}
+// Coach: 7-day food summary
+function viewCoachFood(c) {
+  if (!C.foodReady) return '';
+  const fs = C.foods[c.id] || [], since = addDays(TODAY(), -6), wk = fs.filter(f => f.log_date >= since);
+  if (!wk.length) return '';
+  const days = [...new Set(wk.map(f => f.log_date))], tot = foodTotals(wk);
+  const t = (C.mealPlans[c.id] || []).find(p => p.status === 'published')?.data?.targets;
+  const gentle = wk.every(f => f.kcal == null);
+  return `<div class="sec" style="margin-top:18px"><h2>Food log</h2><span class="pill">${days.length}/7 days logged</span></div>
+    <div class="card">${gentle ? `<div class="v txt" style="font-size:15px">${wk.length} meals checked off this week (numbers-free plan).</div>`
+      : `<div class="k">Daily average (days they logged)</div>
+      <div style="margin-top:8px">${macroBar('Calories', tot.kcal / days.length, t?.calories, '')}${macroBar('Protein', tot.protein / days.length, t?.protein_g)}</div>`}</div>`;
+}
+
+/* ==========================================================
+   COACH: "Needs you" list
+   ========================================================== */
+function lastActive(c) {
+  const ds = [(C.checkins[c.id] || [])[0]?.check_date, (C.workouts[c.id] || [])[0]?.log_date, (C.suppLogs[c.id] || [])[0], (C.foods[c.id] || []).map(f => f.log_date).sort().pop(), (C.weights?.[c.id] || [])[0]?.log_date].filter(Boolean).sort();
+  return ds.pop() || null;
+}
+const daysAgo = d => Math.round((new Date(TODAY() + 'T12:00:00') - new Date(d + 'T12:00:00')) / 864e5);
+function needsFor(c) {
+  const out = [];
+  [clientStatus(c), suppStatus(c), nutStatus(c)].forEach((st, i) => {
+    if (!st || !(st[1] === 'hot' || st[1] === 'bad')) return;
+    if (c.tier === 'app' && /needs draft/i.test(st[0])) return;   // app plans build themselves; only flag held/failed ones
+    out.push({ t: (c.tier === 'app' ? 'Held · ' : '') + (i === 0 ? 'Program: ' + st[0].toLowerCase() : st[0]), cls: st[1], p: 1 });
+  });
+  if (C.ciReady) {
+    const ci = C.checkins[c.id] || [];
+    const open = ci.filter(x => x.kind === 'weekly' && !x.coach_reply);
+    if (open.length) out.push({ t: 'Check-in to reply to', cls: 'hot', p: 0 });
+    const recent = ci.filter(x => x.kind === 'daily' && x.check_date >= addDays(TODAY(), -6)).slice(0, 3);
+    if (recent.length >= 2 && recent.filter(x => x.mood && x.mood <= 2).length >= 2) out.push({ t: 'Low mood lately', cls: 'bad', p: 0 });
+  }
+  if (c.tier !== 'app' && c.active) {
+    const la = lastActive(c);
+    if (la && daysAgo(la) >= 3) out.push({ t: `Quiet for ${daysAgo(la)} days`, cls: 'warn', p: 2 });
+    const pub = (C.programs[c.id] || []).find(p => p.status === 'published');
+    const lastWo = (C.workouts[c.id] || [])[0]?.log_date;
+    if (C.woReady && pub && (!lastWo || daysAgo(lastWo) >= 7) && pub.published_at && daysAgo(iso(new Date(pub.published_at))) >= 7) out.push({ t: lastWo ? `No workout in ${daysAgo(lastWo)} days` : 'No workouts logged yet', cls: 'warn', p: 3 });
+  }
+  return out.sort((a, b) => a.p - b.p);
+}
+function needsYouHtml() {
+  const rows = C.clients.filter(c => c.id !== S.user.id && (c.active || c.tier)).map(c => ({ c, n: needsFor(c) })).filter(x => x.n.length)
+    .sort((a, b) => a.n[0].p - b.n[0].p || b.n.length - a.n.length);
+  return `<div class="needs">
+    <div class="sec"><h2>Needs you</h2>${rows.length ? `<span class="pill hot">${rows.length}</span>` : ''}</div>
+    ${rows.length ? `<div class="list">${rows.slice(0, 10).map(({ c, n }) => `<button class="row client need" data-client="${c.id}">
+      <span style="flex:1;min-width:0"><div class="name">${esc(c.full_name || c.email)}</div><div class="need-why">${n.slice(0, 3).map(x => `<span class="pill ${x.cls}">${esc(x.t)}</span>`).join('')}</div></span><span class="chev">${ICON.right}</span></button>`).join('')}</div>`
+      : `<div class="card" style="text-align:center"><b>All caught up ✓</b><div class="muted" style="font-size:13px;margin-top:4px">Nobody's waiting on you right now.</div></div>`}
+  </div>`;
 }
 
 /* ==========================================================
@@ -2534,6 +3176,9 @@ function avConsistency() {
   const since = avSt().avatar_started_at || '0000-00-00', days = new Set();
   S.logs.forEach(k => { const d = k.split('|')[1]; if (d >= since) days.add(d); });
   (S.weights || []).forEach(w => { if (w.log_date >= since) days.add(w.log_date); });
+  (S.workouts || []).forEach(w => { if (w.log_date >= since) days.add(w.log_date); });
+  (S.checkins || []).forEach(c => { if (c.kind === 'daily' && c.check_date >= since) days.add(c.check_date); });
+  (S.foods || []).forEach(f => { if (f.log_date >= since) days.add(f.log_date); });
   const n = days.size; return { days: n, level: Math.min(10, 1 + Math.floor(n / 9)), p: Math.min(1, n / 90) };
 }
 function avProgress() {
@@ -2903,7 +3548,8 @@ function viewMe() {
   return `
     <div class="card"><div class="k">Name</div><div class="v">${esc(p.full_name || '—')}</div></div>
     <div class="card"><div class="k">Email</div><div class="v">${esc(p.email || S.user.email)}</div></div>
-    <div class="card"><div class="k">Plan</div><div class="v">${p.tier === 'transformation' ? 'Transformation Coaching' : p.tier === 'fitness' ? 'Fitness Coaching' : 'Member'}</div></div>
+    <div class="card"><div class="k">Plan</div><div class="v">${{ transformation: 'Transformation Coaching', fitness: 'Fitness Coaching', app: 'Lock In App' }[p.tier] || 'Member'}</div></div>
+    ${upgradeCard()}
     ${badgesCard()}
     ${meAvatarCard()}
     ${appearanceCard()}
@@ -2913,7 +3559,7 @@ function viewMe() {
     <button class="btn btn-ghost" id="out" style="margin-top:14px">Sign Out</button>`;
 }
 function bindMe() { const b = document.getElementById('out'); if (b && S.tab === 'me') b.onclick = signOut; if (S.tab === 'me') { bindAppearance(); bindBadges(); bindMeAvatar(); } }
-async function signOut() { await api.signOut(); stopPoll(); S.user = null; S.tab = 'today'; S.intake = S.program = S.suppIntake = S.protocol = S.nutIntake = S.mealPlan = null; N.loadedFor = null; N.checked = new Set(); N.view = 'plan'; S.settings = null; S.compounds = []; S.injLogs = []; S.overlay = null; S.badges = []; S.weights = []; S.avReady = false; A.shownP = null; A.view = 'now'; A.form = null; document.body.style.overflow = ''; Q.on = false; C.loaded = false; C.sel = null; S.loginStep = 'email'; sheetOpen = false; $app.classList.remove('wide'); renderLogin(); }
+async function signOut() { await api.signOut(); stopPoll(); S.user = null; S.tab = 'today'; S.intake = S.program = S.suppIntake = S.protocol = S.nutIntake = S.mealPlan = null; N.loadedFor = null; N.checked = new Set(); N.view = 'plan'; S.settings = null; S.compounds = []; S.injLogs = []; S.overlay = null; S.badges = []; S.weights = []; S.avReady = false; S.checkins = []; S.workouts = []; S.foods = []; S.ciReady = S.woReady = S.foodReady = false; CI.draft = null; CI.w = null; CI.editing = false; W.entries = []; clearTimeout(waitT); waitT = null; A.shownP = null; A.view = 'now'; A.form = null; document.body.style.overflow = ''; Q.on = false; C.loaded = false; C.sel = null; S.loginStep = 'email'; sheetOpen = false; $app.classList.remove('wide'); renderLogin(); }
 
 /* ---------- Streak ---------- */
 function computeStreak() {
@@ -2953,6 +3599,10 @@ async function loadData() {
   } catch (e) { S.pepReady = false; } // tracker tables not set up yet → hide the feature
   try { S.weights = (await api.weights(S.user.id)) || []; S.avReady = S.pepReady; }
   catch (e) { S.weights = []; S.avReady = false; }   // phase 9 not run yet → hide the avatar
+  const [ci, wo, fd] = await Promise.allSettled([api.checkins(S.user.id), api.workouts(S.user.id), api.foods(S.user.id, addDays(TODAY(), -30))]);
+  S.ciReady = ci.status === 'fulfilled'; S.checkins = S.ciReady ? ci.value || [] : [];   // phase 10 not run yet → features stay hidden
+  S.woReady = wo.status === 'fulfilled'; S.workouts = S.woReady ? wo.value || [] : [];
+  S.foodReady = fd.status === 'fulfilled'; S.foods = S.foodReady ? fd.value || [] : [];
   try { S.badges = await api.badges() || []; }
   catch (e) { try { S.badges = JSON.parse(localStorage.getItem('wt-badges-' + S.user.id) || '[]'); } catch (_) { S.badges = []; } }
   // Self-heal: if they submitted a questionnaire but nothing's published yet, nudge the server.
