@@ -474,6 +474,63 @@
   .needs .pill{font-size:10.5px;padding:5px 8px}
   .app-members summary{list-style:none;cursor:pointer}
   .card.upgrade{border-color:rgba(var(--accent-rgb),.35);background:radial-gradient(ellipse 80% 120% at 100% 0%,rgba(var(--accent-rgb),.14),transparent 70%),var(--card)}
+  /* ---- round 2 ---- */
+  .top-r{display:flex;align-items:center;gap:8px}
+  .chat-btn{position:relative;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--text)}
+  .chat-btn i{position:absolute;top:-3px;right:-3px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:var(--accent);color:var(--on-accent);font-size:10px;font-weight:900;font-style:normal;display:grid;place-items:center}
+  .thread{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+  .bub{max-width:82%;padding:10px 13px;border-radius:16px;font-size:15px;line-height:1.4;white-space:pre-wrap;word-wrap:break-word}
+  .bub small{display:block;font-size:10.5px;opacity:.6;margin-top:4px}
+  .bub.me{align-self:flex-end;background:var(--accent);color:var(--on-accent);border-bottom-right-radius:5px}
+  .bub.them{align-self:flex-start;background:var(--card-2);border:1px solid var(--line);border-bottom-left-radius:5px}
+  .chat-input{display:flex;gap:8px;align-items:flex-end;margin-top:14px}
+  .chat-input .field{padding:12px;font-size:15px}
+  .chat-input .btn{width:auto;padding:13px 16px;font-size:14px}
+  .ph-add{display:grid;grid-template-columns:1fr 1.2fr;gap:8px;margin-top:6px}
+  .ph-day{margin-top:16px}
+  .ph-day b{font-size:13px;color:var(--muted)}
+  .ph-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+  .ph-cell{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:var(--card-2);border:2px solid transparent;padding:0}
+  .ph-cell.sel{border-color:var(--accent)}
+  .ph-cell img{width:100%;height:100%;object-fit:cover;display:block}
+  .ph-cell span{position:absolute;left:6px;bottom:6px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;background:rgba(0,0,0,.6);color:#fff;padding:3px 6px;border-radius:6px}
+  .ph-cell i{position:absolute;top:4px;right:4px;width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-style:normal;font-weight:800;display:grid;place-items:center;font-size:14px}
+  .cmp{position:relative;aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:var(--card-2);margin-top:12px}
+  .cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .cmp-bar{position:absolute;top:0;bottom:0;width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.5)}
+  .cmp-l,.cmp-r{position:absolute;top:10px;font-size:11px;font-weight:800;background:rgba(0,0,0,.6);color:#fff;padding:4px 8px;border-radius:8px}
+  .cmp-l{left:10px}.cmp-r{right:10px}
+  .seg.seg4{grid-template-columns:repeat(4,1fr)}
+  .seg.seg4 button{font-size:12.5px;padding:10px 2px}
+  .f-search{display:flex;gap:8px;margin-top:12px}
+  .f-search .field{padding:12px;font-size:15px}
+  .f-amt{display:grid;grid-template-columns:90px 1fr;gap:8px;margin-top:12px}
+  .f-amt .field{padding:12px;font-size:15px}
+  .f-macros{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px;text-align:center}
+  .f-macros div{background:var(--card-2);border-radius:12px;padding:10px 4px}
+  .f-macros b{display:block;font-size:18px}
+  .f-macros small{font-size:11px;color:var(--muted)}
+  .scan{position:relative;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:4/3;margin-top:12px}
+  .scan video{width:100%;height:100%;object-fit:cover}
+  .scan-frame{position:absolute;left:12%;right:12%;top:30%;bottom:30%;border:3px solid var(--accent);border-radius:14px;box-shadow:0 0 0 999px rgba(0,0,0,.35)}
+  .scan-manual{display:flex;gap:8px;margin-top:10px}
+  .scan-manual .field{padding:12px;font-size:15px}
+  .wo-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .wo-head small{display:block}
+  .wo-sw{color:var(--accent-2)!important}
+  .wo-swap{font-size:12px;white-space:nowrap;padding-top:2px}
+  .wo-set{grid-template-columns:20px 1fr auto 1fr 40px!important}
+  .wo-done{width:40px;height:40px;border-radius:11px;border:1px solid var(--line);background:var(--card-2);color:var(--muted);font-weight:900;font-size:16px}
+  .wo-done.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+  .wo-set.done .field{border-color:rgba(var(--accent-rgb),.5)}
+  .rest-bar{position:sticky;bottom:-24px;margin:14px -20px -24px;padding:14px 20px calc(14px + env(safe-area-inset-bottom));background:var(--bg-2);border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;overflow:hidden}
+  .rest-bar[hidden]{display:none}
+  .rest-fill{position:absolute;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .25s linear}
+  .rest-bar span{flex:1;font-size:14px;color:var(--muted)}
+  .rest-bar b{font-size:24px;color:var(--text);margin-left:6px;font-variant-numeric:tabular-nums}
+  .rest-bar button{padding:9px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-weight:800;font-size:13px;color:var(--text)}
+  .recap-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;border-color:rgba(var(--accent-rgb),.35)}
+  .recap-img{width:100%;border-radius:16px;margin-top:12px;display:block;border:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -611,11 +668,12 @@ function makeSupabaseApi() {
       const base = { user_id: ses.session.user.id, peptides_answered: !!st.peptides_answered, peptides_enabled: !!st.peptides_enabled, peptide_terms_at: st.peptide_terms_at || null, updated_at: new Date().toISOString() };
       const theme = { theme: st.theme || null, theme_bg: st.theme_bg || null };
       const av = { avatar_goal: st.avatar_goal || null, avatar_sex: st.avatar_sex || null, start_weight: st.start_weight ?? null, goal_weight: st.goal_weight ?? null, avatar_started_at: st.avatar_started_at || null, avatar_off: !!st.avatar_off };
-      const tries = [{ ...base, ...theme, ...av }, { ...base, ...theme }, base];   // older databases may not have every column yet
+      const rem = { reminders_on: !!st.reminders_on, reminder_hour: st.reminder_hour ?? null, reminder_tz: st.reminder_tz || null };
+      const tries = [{ ...base, ...theme, ...av, ...rem }, { ...base, ...theme, ...av }, { ...base, ...theme }, base];   // older databases may not have every column yet
       let err;
       for (let i = 0; i < tries.length; i++) {
         const r = await sb.from('user_settings').upsert(tries[i], { onConflict: 'user_id' });
-        if (!r.error) return { avatarMissing: i > 0 };
+        if (!r.error) return { avatarMissing: i > 1, remindersMissing: i > 0 };
         err = r.error; if (!/column|schema cache/i.test(err.message || '')) break;
       }
       throw err;
@@ -659,6 +717,28 @@ function makeSupabaseApi() {
     async deleteFood(id) { must(await sb.from('food_logs').delete().eq('id', id)); },
     async coachFoods(since) { return must(await sb.from('food_logs').select('user_id,log_date,kcal,protein,carbs,fat,servings').gte('log_date', since).limit(5000)); },
     async coachSuppLogs(since) { return must(await sb.from('supplement_logs').select('user_id,log_date').gte('log_date', since).limit(5000)); },
+    // ---- Messages ----
+    async messages(uid) { return must(await sb.from('messages').select('id,client_id,sender_id,body,read_at,created_at').eq('client_id', uid).order('created_at', { ascending: false }).limit(200)); },
+    async sendMessage(client_id, body) { return must(await sb.from('messages').insert({ client_id, body }).select('id,client_id,sender_id,body,read_at,created_at').single()); },
+    async markMessagesRead(ids) { must(await sb.from('messages').update({ read_at: new Date().toISOString() }).in('id', ids)); },
+    async coachMessages(since) { return must(await sb.from('messages').select('id,client_id,sender_id,body,read_at,created_at').gte('created_at', since).order('created_at', { ascending: false }).limit(3000)); },
+    async callNotify(body) {
+      const { data } = await sb.auth.getSession();
+      const res = await fetch('/api/notify', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + (data.session?.access_token || '') }, body: JSON.stringify(body) });
+      const out = await res.json().catch(() => ({})); if (!res.ok) throw new Error(out.error || 'Notification failed'); return out;
+    },
+    notifyMessage(id) { this.callNotify({ type: 'message', id }).catch(() => {}); },
+    notifyReply(id) { this.callNotify({ type: 'checkin_reply', id }).catch(() => {}); },
+    async testPush() { return this.callNotify({ type: 'test' }); },
+    // ---- Push subscriptions ----
+    async savePushSub(row) {
+      const { data: ses } = await sb.auth.getSession();
+      must(await sb.from('push_subscriptions').upsert({ user_id: ses.session.user.id, ...row }, { onConflict: 'endpoint' }));
+    },
+    // ---- Progress photos ----
+    async photos(uid) { return must(await sb.from('progress_photos').select('id,taken_on,pose,path,created_at').eq('user_id', uid).order('taken_on', { ascending: false }).limit(300)); },
+    async addPhoto(row) { return must(await sb.from('progress_photos').insert(row).select('id,taken_on,pose,path,created_at').single()); },
+    async deletePhoto(id, path) { must(await sb.from('progress_photos').delete().eq('id', id)); await sb.storage.from('checkins').remove([path]).catch(() => {}); },
     async compounds() { return must(await sb.from('peptide_compounds').select('id,name,dose,days,sites').eq('archived', false).order('created_at')); },
     async addCompound(row) { return must(await sb.from('peptide_compounds').insert(row).select('id,name,dose,days,sites').single()); },
     async updateCompound(id, row) { must(await sb.from('peptide_compounds').update(row).eq('id', id)); },
@@ -699,7 +779,10 @@ function makeDemoApi() {
   const demoWorkouts = [{ id: 'wo1', user_id: 'demo', log_date: addDays(TODAY(), -3), day_name: 'Day 1: Lower (Glute focus)', created_at: new Date(Date.now() - 3 * 864e5).toISOString(), entries: [
     { name: 'Hip Thrust', sets: [{ w: 135, r: 10 }, { w: 135, r: 9 }, { w: 135, r: 8 }, { w: 135, r: 8 }] },
     { name: 'Romanian Deadlift', sets: [{ w: 95, r: 10 }, { w: 95, r: 10 }, { w: 95, r: 9 }] }] }];
-  const demoFoods = [];
+  const demoFoods = [], demoPhotoRows = [];
+  const demoMsgs = [
+    { id: 'mg1', client_id: 'sarah', sender_id: 'sarah', body: 'Hey Zane, my gym closes early Thursday. Can I do Day 3 on Friday instead?', read_at: null, created_at: new Date(Date.now() - 3 * 3600e3).toISOString() },
+    { id: 'mg2', client_id: 'demo', sender_id: 'zane', body: 'Proud of you this week. Keep stacking days. 🔒', read_at: null, created_at: new Date(Date.now() - 5 * 3600e3).toISOString() }];
   const M = (slot, title, ing, ins, c, p, cb, f) => ({ slot, title, ingredients: ing, instructions: ins, calories: c, protein_g: p, carbs_g: cb, fat_g: f });
   const DEMO_MEALPLAN = { summary: 'Simple, high-protein meals you can prep twice a week. Rice bowls on training days, a little lighter on rest days.', gentle: false,
     targets: { calories: 2675, protein_g: 160, carbs_g: 330, fat_g: 80 },
@@ -850,6 +933,16 @@ function makeDemoApi() {
     async deleteFood(id) { const i = demoFoods.findIndex(f => f.id === id); if (i > -1) demoFoods.splice(i, 1); },
     async coachFoods() { return demoFoods.slice(); },
     async coachSuppLogs() { return logs.map(l => ({ user_id: 'demo', log_date: l.log_date })); },
+    async messages() { return demoMsgs.filter(m => m.client_id === 'demo').map(m => ({ ...m })).sort((a, b) => (a.created_at < b.created_at ? 1 : -1)); },
+    async sendMessage(client_id, body) { const m = { id: 'mg' + (++n), client_id, sender_id: 'demo', body, read_at: null, created_at: new Date().toISOString() }; demoMsgs.push(m); return { ...m }; },
+    async markMessagesRead(ids) { demoMsgs.forEach(m => { if (ids.includes(m.id)) m.read_at = new Date().toISOString(); }); },
+    async coachMessages() { return demoMsgs.map(m => ({ ...m })).sort((a, b) => (a.created_at < b.created_at ? 1 : -1)); },
+    notifyMessage() {}, notifyReply() {},
+    async testPush() { return { ok: true }; },
+    async savePushSub() {},
+    async photos() { return demoPhotoRows.map(p => ({ ...p })); },
+    async addPhoto(row) { const r = { id: 'ph' + (++n), created_at: new Date().toISOString(), ...row }; demoPhotoRows.unshift(r); return { ...r }; },
+    async deletePhoto(id) { const i = demoPhotoRows.findIndex(p => p.id === id); if (i > -1) demoPhotoRows.splice(i, 1); },
     async compounds() { return demoComps.slice(); },
     async addCompound(row) { const c = { id: 'c' + (++n), ...row }; demoComps.push(c); return c; },
     async updateCompound(id, row) { Object.assign(demoComps.find(c => c.id === id), row); },
@@ -934,7 +1027,7 @@ function bindAppearance() {
 /* ==========================================================
    STATE + RENDERING
    ========================================================== */
-const S = { user: null, profile: null, tab: 'today', date: TODAY(), sups: [], logs: new Set(), streak: 0, loginEmail: '', loginStep: 'email', welcome: new URLSearchParams(location.search).has('welcome'), intake: null, program: null, suppIntake: null, protocol: null, nutIntake: null, mealPlan: null, settings: null, compounds: [], injLogs: [], overlay: null, pepReady: false, badges: [], weights: [], avReady: false, checkins: [], ciReady: false, workouts: [], woReady: false, foods: [], foodReady: false };
+const S = { user: null, profile: null, tab: 'today', date: TODAY(), sups: [], logs: new Set(), streak: 0, loginEmail: '', loginStep: 'email', welcome: new URLSearchParams(location.search).has('welcome'), intake: null, program: null, suppIntake: null, protocol: null, nutIntake: null, mealPlan: null, settings: null, compounds: [], injLogs: [], overlay: null, pepReady: false, badges: [], weights: [], avReady: false, checkins: [], ciReady: false, workouts: [], woReady: false, foods: [], foodReady: false, msgs: [], msgReady: false, photos: [], photoReady: false };
 const $app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const key = (id, d) => id + '|' + d;
@@ -953,7 +1046,9 @@ const ICON = {
   program: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg>',
   nutrition: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.4 0-8-3.6-8-8 0-3 1.7-5.6 4.2-6.9C9.3 5.5 10.6 6 12 6s2.7-.5 3.8.1C18.3 7.4 20 10 20 13c0 4.4-3.6 8-8 8z"/><path d="M12 6c0-1.7.8-3 2.5-3.5"/></svg>',
   coach: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 13l2 2 4-4"/></svg>',
-  me: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>'
+  me: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+  chat: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+  scan: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 8v8M11 8v8M14 8v8M17 8v8"/></svg>'
 };
 
 /* ---------- Login ---------- */
@@ -1041,7 +1136,7 @@ function renderShell() {
     ${demoBar()}
     <div class="top">
       <div class="hello">${greeting()}<b>${esc(first)}</b></div>
-      <span class="tier">${tierLabel}</span>
+      <div class="top-r">${chatButton()}<span class="tier">${tierLabel}</span></div>
     </div>
     ${body}
     <nav class="tabs"><div class="in" style="--tabs:${tabs.length}">
@@ -1060,6 +1155,7 @@ function renderShell() {
     }
   });
   bindToday(); bindSheet(); bindMe(); bindProgram(); bindCoach(); bindNutrition(); bindOverlay();
+  bindChat(); bindPhotos(); bindRecap();
   document.body.style.overflow = S.overlay ? 'hidden' : '';
   maybeInstallHint();
   appWaitPoll();
@@ -1081,6 +1177,7 @@ function viewToday() {
   const allDone = total && done === total;
   const msg = !total ? 'Add your supplements to start' : allDone ? 'All done. That\'s locking in.' : `${total - done} left to take`;
   return `
+    ${recapCard()}
     ${weeklyCards()}
     ${dailyCard()}
     ${avatarCard()}
@@ -1367,6 +1464,8 @@ async function loadCoach() {
   C.woReady = wo.status === 'fulfilled'; C.workouts = group(wo);
   C.foodReady = fd.status === 'fulfilled'; C.foods = group(fd);
   C.suppLogs = {}; Object.entries(group(sl)).forEach(([u, rows]) => { C.suppLogs[u] = [...new Set(rows.map(r => r.log_date))].sort().reverse(); });
+  const mg = await api.coachMessages(new Date(Date.now() - 60 * 864e5).toISOString()).then(v => ({ status: 'fulfilled', value: v }), () => ({ status: 'rejected' }));
+  C.msgReady = mg.status === 'fulfilled'; C.msgs = group(mg, 'client_id');
   C.loaded = true;
 }
 function viewCoach() {
@@ -1437,6 +1536,7 @@ function viewCoachClient() {
     ${intake ? `<details class="card"><summary><span class="k">Questionnaire answers</span></summary>
       <div class="answers">${Object.entries(intake.answers || {}).map(([k, v]) => `<div><span>${esc(label(k))}</span><b>${esc(Array.isArray(v) ? v.join(', ') : v)}</b></div>`).join('')}</div>
     </details>` : ''}
+    ${viewCoachMessages(c)}
     ${viewCoachCheckins(c)}
     <div class="sec" style="margin-top:18px"><h2>Program</h2>${draft && draft.status !== 'generating' ? `<span class="pill hot">Draft, not visible to client</span>` : ''}</div>
     ${programPart}
@@ -1542,7 +1642,7 @@ function bindCoach() {
     return;
   }
   $('cBack').onclick = () => { stopPoll(); C.sel = null; C.edit = null; C.sedit = null; C.nedit = null; C.swapOpen = null; renderShell(); };
-  bindCoachSupps(); bindCoachNutrition(); bindCoachCheckins();
+  bindCoachSupps(); bindCoachNutrition(); bindCoachCheckins(); bindCoachMessages();
   $('cGen') && ($('cGen').onclick = () => generate(''));
   $('cEditPub') && ($('cEditPub').onclick = async () => {
     const pub = (C.programs[C.sel] || []).find(p => p.status === 'published');
@@ -2295,7 +2395,10 @@ function overlayHtml() {
   if (o === 'ci-weekly' && CI.w) inner = weeklyHtml();
   if (o === 'wo-log' && W.entries.length) inner = woHtml();
   if (o === 'food-log') inner = foodLogHtml();
-  const full = ['pep-setup', 'pep-form', 'pep-log', 'pep-history', 'av-setup', 'av-log', 'ci-weekly', 'wo-log', 'food-log'].includes(o);
+  if (o === 'chat') inner = chatHtml();
+  if (o === 'photos') inner = photosHtml();
+  if (o === 'recap') inner = recapHtml();
+  const full = ['pep-setup', 'pep-form', 'pep-log', 'pep-history', 'av-setup', 'av-log', 'ci-weekly', 'wo-log', 'food-log', 'chat', 'photos', 'recap'].includes(o);
   return `<div class="ov-bg"></div><div class="ov ${full ? 'full' : ''}">${inner}</div>`;
 }
 
@@ -2597,7 +2700,7 @@ function bindCoachCheckins() {
     if (!txt) return toast('Write a reply first.');
     b.disabled = true;
     try {
-      await api.coachReply(id, txt);
+      await api.coachReply(id, txt); api.notifyReply(id);
       Object.values(C.checkins).flat().forEach(x => { if (x.id === id) Object.assign(x, { coach_reply: txt, replied_at: new Date().toISOString() }); });
       toast('Reply sent. They\'ll see it on their Today tab.'); renderShell();
     } catch (e) { b.disabled = false; toast("Couldn't send the reply."); }
@@ -2630,7 +2733,7 @@ function startWorkout(dayIdx) {
   const day = (S.program?.data?.days || [])[dayIdx]; if (!day) return;
   let saved = null; try { saved = JSON.parse(localStorage.getItem(WO_DRAFT()) || 'null'); } catch (e) {}
   if (saved && saved.dayName === day.name && Date.now() - saved.started < 6 * 3600e3) { Object.assign(W, { day: dayIdx, entries: saved.entries, started: saved.started }); toast('Picked up where you left off'); }
-  else Object.assign(W, { day: dayIdx, started: Date.now(), entries: (day.exercises || []).map(x => ({ name: x.name, target: [x.sets && `${x.sets} × ${x.reps || ''}`, x.rir !== '' && x.rir != null ? `RIR ${x.rir}` : ''].filter(Boolean).join(' · '), sets: Array.from({ length: Math.min(10, Math.max(1, parseInt(x.sets) || 3)) }, () => ({ w: '', r: '' })) })) });
+  else Object.assign(W, { day: dayIdx, started: Date.now(), entries: (day.exercises || []).map(x => ({ name: x.name, rest: x.rest || '', target: [x.sets && `${x.sets} × ${x.reps || ''}`, x.rir !== '' && x.rir != null ? `RIR ${x.rir}` : ''].filter(Boolean).join(' · '), sets: Array.from({ length: Math.min(10, Math.max(1, parseInt(x.sets) || 3)) }, () => ({ w: '', r: '' })) })) });
   openOverlay('wo-log');
 }
 function saveWoDraft() { try { localStorage.setItem(WO_DRAFT(), JSON.stringify({ dayName: (S.program?.data?.days || [])[W.day]?.name, started: W.started, entries: W.entries })); } catch (e) {} }
@@ -2639,22 +2742,25 @@ function woHtml() {
   return `
     <div class="ov-top"><div style="min-width:0"><div class="k" style="color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase">Workout</div><div class="display" style="font-size:22px;line-height:1.05;margin-top:4px">${esc(day.name || 'Workout')}</div></div><button class="link" id="woClose">Close</button></div>
     ${W.entries.map((e, ei) => { const last = lastSets(e.name); return `<div class="wo-ex">
-      <div class="wo-head"><b>${esc(e.name)}</b>${e.target ? `<small>${esc(e.target)}</small>` : ''}</div>
+      <div class="wo-head"><div><b>${esc(e.name)}</b>${e.target ? `<small>${esc(e.target)}${e.rest ? ` · rest ${esc(e.rest)}` : ''}</small>` : ''}${e.swappedFrom ? `<small class="wo-sw">Swapped from ${esc(e.swappedFrom)}</small>` : ''}</div><button class="link wo-swap" data-woswap="${ei}">Swap</button></div>
       ${last ? `<div class="wo-last">Last time: ${last.sets.map(setTxt).join(', ')}</div>` : ''}
-      ${e.sets.map((st, si) => { const ph = last?.sets[si] || last?.sets[last.sets.length - 1]; return `<div class="wo-set"><span>${si + 1}</span>
+      ${e.sets.map((st, si) => { const ph = last?.sets[si] || last?.sets[last.sets.length - 1]; return `<div class="wo-set ${st.d ? 'done' : ''}"><span>${si + 1}</span>
         <input class="field" inputmode="decimal" type="number" step="0.5" min="0" placeholder="${ph && +ph.w ? +ph.w : 'lb'}" value="${esc(st.w)}" data-wo="${ei}:${si}:w" aria-label="Set ${si + 1} weight" />
         <i>lb ×</i>
-        <input class="field" inputmode="numeric" type="number" min="0" max="200" placeholder="${ph ? +ph.r : 'reps'}" value="${esc(st.r)}" data-wo="${ei}:${si}:r" aria-label="Set ${si + 1} reps" /></div>`; }).join('')}
+        <input class="field" inputmode="numeric" type="number" min="0" max="200" placeholder="${ph ? +ph.r : 'reps'}" value="${esc(st.r)}" data-wo="${ei}:${si}:r" aria-label="Set ${si + 1} reps" />
+        <button class="wo-done ${st.d ? 'on' : ''}" data-wodone="${ei}:${si}" aria-label="Set ${si + 1} done, start rest timer">✓</button></div>`; }).join('')}
       <div class="wo-actions"><button class="link" data-woadd="${ei}">+ Set</button>${e.sets.length > 1 ? `<button class="link" data-wodel="${ei}" style="color:var(--muted)">− Set</button>` : ''}</div>
     </div>`; }).join('')}
     <div class="err" id="err"></div>
     <button class="btn btn-primary" id="woFinish" style="margin-top:6px">Finish workout</button>
-    <p class="muted" style="font-size:12px;text-align:center;margin-top:8px">Blank sets are skipped. Leave weight empty for bodyweight moves.</p>`;
+    <p class="muted" style="font-size:12px;text-align:center;margin-top:8px">Tap ✓ after each set to start your rest timer. Blank sets are skipped. Leave weight empty for bodyweight moves.</p>
+    ${restBarHtml()}`;
 }
 function bindWorkoutOverlay() {
   if (S.overlay !== 'wo-log') return;
   const $ = id => document.getElementById(id);
-  $('woClose').onclick = () => { saveWoDraft(); closeOverlay(); toast('Saved. Tap Start workout to keep going.'); };
+  bindRestTools();
+  $('woClose').onclick = () => { saveWoDraft(); stopRest(); closeOverlay(); toast('Saved. Tap Start workout to keep going.'); };
   document.querySelectorAll('[data-wo]').forEach(inp => inp.oninput = () => { const [ei, si, f] = inp.dataset.wo.split(':'); W.entries[+ei].sets[+si][f] = inp.value; saveWoDraft(); });
   const re = () => { const y = document.querySelector('.ov')?.scrollTop; renderShell(); const ov = document.querySelector('.ov'); if (ov && y != null) ov.scrollTop = y; };
   document.querySelectorAll('[data-woadd]').forEach(b => b.onclick = () => { const e = W.entries[+b.dataset.woadd]; if (e.sets.length < 12) e.sets.push({ w: e.sets[e.sets.length - 1]?.w || '', r: '' }); saveWoDraft(); re(); });
@@ -2668,7 +2774,7 @@ function bindWorkoutOverlay() {
       const row = await api.logWorkout({ log_date: TODAY(), day_name: (S.program?.data?.days || [])[W.day]?.name || 'Workout', entries });
       S.workouts = [row, ...(S.workouts || [])];
       try { localStorage.removeItem(WO_DRAFT()); } catch (e) {}
-      closeOverlay();
+      stopRest(); closeOverlay();
       const prs = [];
       for (const e of entries) {
         const k = exKey(e.name), top = e.sets.reduce((a, st) => (e1rm(st.w, st.r) > e1rm(a.w, a.r) ? st : a), e.sets[0]);
@@ -2756,11 +2862,13 @@ function recentFoods() {
 function foodLogHtml() {
   const g = foodGentle(), plan = planMeals(), rec = recentFoods(), c = F.custom;
   if (!plan.length && F.tab === 'plan') F.tab = rec.length && !g ? 'recent' : 'custom';
-  const tabs = [plan.length && ['plan', 'My plan'], !g && rec.length && ['recent', 'Recent'], ['custom', g ? 'Other meal' : 'Custom']].filter(Boolean);
+  if (g && F.tab === 'search') F.tab = 'plan';
+  const tabs = [!g && ['search', 'Search'], plan.length && ['plan', 'My plan'], !g && rec.length && ['recent', 'Recent'], ['custom', g ? 'Other meal' : 'Custom']].filter(Boolean);
   const kc = x => (g ? '' : `<small>${Math.round(+x.kcal || +x.calories || 0)} cal · ${Math.round(+x.protein || +x.protein_g || 0)}g P</small>`);
   return `
     <div class="ov-top"><div class="display ov-title" style="margin:0">Log <span class="accent">${g ? 'a meal' : 'food'}</span></div><button class="link" id="fClose">Done</button></div>
-    ${tabs.length > 1 ? `<div class="seg ${tabs.length === 3 ? 'seg3' : ''}">${tabs.map(([k, l]) => `<button class="${F.tab === k ? 'on' : ''}" data-ftab="${k}">${l}</button>`).join('')}</div>` : ''}
+    ${tabs.length > 1 ? `<div class="seg ${tabs.length === 3 ? 'seg3' : tabs.length === 4 ? 'seg4' : ''}">${tabs.map(([k, l]) => `<button class="${F.tab === k ? 'on' : ''}" data-ftab="${k}">${l}</button>`).join('')}</div>` : ''}
+    ${F.tab === 'search' ? foodSearchHtml() : ''}
     ${F.tab === 'plan' ? `<div class="list" style="margin-top:12px">${plan.map(({ m, ref }) => `<button class="row f-pick" data-fplan="${esc(ref)}"><span style="flex:1;min-width:0"><div class="name">${esc(m.title)}</div><div class="dose">${esc(m.slot || '')}${g ? '' : ` · ${Math.round(m.calories || 0)} cal · ${Math.round(m.protein_g || 0)}g P`}</div></span><span class="f-plus">${loggedRef(ref) ? '✓' : '+'}</span></button>`).join('')}</div>` : ''}
     ${F.tab === 'recent' ? `<div class="list" style="margin-top:12px">${rec.map(f => `<button class="row f-pick" data-frec="${f.id}"><span style="flex:1;min-width:0"><div class="name">${esc(f.name)}</div><div class="dose">${kc(f).replace(/<\/?small>/g, '')}</div></span><span class="f-plus">+</span></button>`).join('')}</div>` : ''}
     ${F.tab === 'custom' ? `
@@ -2797,7 +2905,7 @@ async function toggleMealLog(ref, m) {
 }
 function bindFood() {
   const $ = id => document.getElementById(id);
-  $('foodOpen') && ($('foodOpen').onclick = () => { F.tab = 'plan'; openOverlay('food-log'); });
+  $('foodOpen') && ($('foodOpen').onclick = () => { F.tab = foodGentle() ? 'plan' : 'search'; FS.pick = null; openOverlay('food-log'); });
   document.querySelectorAll('[data-fdel]').forEach(b => b.onclick = async () => {
     try { await api.deleteFood(b.dataset.fdel); S.foods = S.foods.filter(f => f.id !== b.dataset.fdel); renderShell(); } catch (e) { toast("Couldn't remove it."); }
   });
@@ -2812,8 +2920,9 @@ function bindFoodOverlay() {
   if (S.overlay !== 'food-log') return;
   const $ = id => document.getElementById(id), c = F.custom;
   const keep = () => { if ($('fName')) c.name = $('fName').value; if ($('fKcal')) { c.kcal = $('fKcal').value; c.protein = $('fP').value; c.carbs = $('fC').value; c.fat = $('fF').value; c.servings = $('fServ').value; } };
-  $('fClose').onclick = () => { keep(); closeOverlay(); };
-  document.querySelectorAll('[data-ftab]').forEach(b => b.onclick = () => { keep(); F.tab = b.dataset.ftab; renderShell(); });
+  $('fClose').onclick = () => { keep(); stopScan(); closeOverlay(); };
+  document.querySelectorAll('[data-ftab]').forEach(b => b.onclick = () => { keep(); stopScan(); F.tab = b.dataset.ftab; renderShell(); });
+  bindFoodSearch();
   document.querySelectorAll('[data-fplan]').forEach(b => b.onclick = async () => {
     const hit = planMeals().find(x => x.ref === b.dataset.fplan); if (!hit) return;
     b.disabled = true; await toggleMealLog(hit.ref, hit.m); renderShell();
@@ -2866,6 +2975,13 @@ function needsFor(c) {
     const ci = C.checkins[c.id] || [];
     const open = ci.filter(x => x.kind === 'weekly' && !x.coach_reply);
     if (open.length) out.push({ t: 'Check-in to reply to', cls: 'hot', p: 0 });
+  }
+  if (C.msgReady) {
+    const unread = (C.msgs[c.id] || []).filter(m => m.sender_id === c.id && !m.read_at).length;
+    if (unread) out.push({ t: unread > 1 ? `${unread} new messages` : 'New message', cls: 'hot', p: 0 });
+  }
+  if (C.ciReady) {
+    const ci = C.checkins[c.id] || [];
     const recent = ci.filter(x => x.kind === 'daily' && x.check_date >= addDays(TODAY(), -6)).slice(0, 3);
     if (recent.length >= 2 && recent.filter(x => x.mood && x.mood <= 2).length >= 2) out.push({ t: 'Low mood lately', cls: 'bad', p: 0 });
   }
@@ -2887,6 +3003,529 @@ function needsYouHtml() {
       <span style="flex:1;min-width:0"><div class="name">${esc(c.full_name || c.email)}</div><div class="need-why">${n.slice(0, 3).map(x => `<span class="pill ${x.cls}">${esc(x.t)}</span>`).join('')}</div></span><span class="chev">${ICON.right}</span></button>`).join('')}</div>`
       : `<div class="card" style="text-align:center"><b>All caught up ✓</b><div class="muted" style="font-size:13px;margin-top:4px">Nobody's waiting on you right now.</div></div>`}
   </div>`;
+}
+
+/* ==========================================================
+   DIRECT MESSAGES (coaching clients ↔ Zane)
+   ========================================================== */
+const MSG = { poll: null, coachDraft: {} };
+const canChat = () => S.msgReady && isCoached() && !S.profile?.is_coach;
+const unreadFromCoach = () => (S.msgs || []).filter(m => m.sender_id !== S.user.id && !m.read_at).length;
+function chatButton() {
+  if (!canChat()) return '';
+  const n = unreadFromCoach();
+  return `<button class="chat-btn" id="chatOpen" aria-label="Messages with Zane">${ICON.chat}${n ? `<i>${n > 9 ? '9+' : n}</i>` : ''}</button>`;
+}
+const msgTime = t => { const d = new Date(t), today = new Date(); return d.toDateString() === today.toDateString() ? d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }) : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) + ', ' + d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }); };
+function threadHtml(list, meId, them) {
+  if (!list.length) return `<div class="empty" style="margin:14px 0"><b>No messages yet</b>${them}</div>`;
+  return `<div class="thread">${list.slice().sort((a, b) => (a.created_at < b.created_at ? -1 : 1)).map(m => `<div class="bub ${m.sender_id === meId ? 'me' : 'them'}"><div>${esc(m.body)}</div><small>${msgTime(m.created_at)}</small></div>`).join('')}</div>`;
+}
+function chatHtml() {
+  return `
+    <div class="ov-top"><div class="display ov-title" style="margin:0">Message <span class="accent">Zane</span></div><button class="link" id="chatClose">Close</button></div>
+    ${threadHtml(S.msgs || [], S.user.id, 'Ask a question, share a win, or tell Zane what you need.')}
+    <div class="chat-input"><textarea class="field" id="chatTxt" rows="2" maxlength="2000" placeholder="Write a message…"></textarea><button class="btn btn-primary" id="chatSend">Send</button></div>
+    <p class="muted" style="font-size:11px;text-align:center;margin-top:8px">Zane usually replies within a day. For emergencies, call 911.</p>`;
+}
+async function markCoachMsgsRead() {
+  const ids = (S.msgs || []).filter(m => m.sender_id !== S.user.id && !m.read_at).map(m => m.id);
+  if (!ids.length) return;
+  S.msgs.forEach(m => { if (ids.includes(m.id)) m.read_at = new Date().toISOString(); });
+  try { await api.markMessagesRead(ids); } catch (e) {}
+}
+function scrollThread() { const ov = document.querySelector('.ov'); if (ov) ov.scrollTop = ov.scrollHeight; }
+function bindChat() {
+  const $ = id => document.getElementById(id);
+  $('chatOpen') && ($('chatOpen').onclick = () => openChat());
+  if (S.overlay !== 'chat') return;
+  scrollThread();
+  $('chatClose').onclick = () => { clearInterval(MSG.poll); MSG.poll = null; closeOverlay(); };
+  $('chatSend').onclick = async () => {
+    const txt = $('chatTxt').value.trim(); if (!txt) return;
+    $('chatSend').disabled = true;
+    try { const m = await api.sendMessage(S.user.id, txt); S.msgs = [...(S.msgs || []), m]; api.notifyMessage(m.id); renderShell(); scrollThread(); }
+    catch (e) { $('chatSend').disabled = false; toast(/messages/.test(e.message || '') ? 'Run the phase 11 SQL first.' : "Couldn't send. Check your connection."); }
+  };
+}
+async function openChat() {
+  openOverlay('chat'); markCoachMsgsRead();
+  clearInterval(MSG.poll);
+  MSG.poll = setInterval(async () => {
+    if (S.overlay !== 'chat') { clearInterval(MSG.poll); MSG.poll = null; return; }
+    try { const fresh = await api.messages(S.user.id); if (fresh.length !== (S.msgs || []).length) { const draft = document.getElementById('chatTxt')?.value || ''; S.msgs = fresh; markCoachMsgsRead(); renderShell(); const t = document.getElementById('chatTxt'); if (t) t.value = draft; scrollThread(); } } catch (e) {}
+  }, 12000);
+}
+// Coach side
+function viewCoachMessages(c) {
+  if (!C.msgReady || c.tier === 'app') return '';
+  const list = C.msgs[c.id] || [], unread = list.filter(m => m.sender_id === c.id && !m.read_at).length;
+  return `<div class="sec" style="margin-top:18px"><h2>Messages</h2>${unread ? `<span class="pill hot">${unread} new</span>` : ''}</div>
+    <div class="card">${threadHtml(list.slice(0, 40), S.user.id, `Start the conversation with ${esc((c.full_name || '').split(' ')[0] || 'them')}.`)}
+      <div class="chat-input" style="margin-top:12px"><textarea class="field" id="cMsgTxt" rows="2" maxlength="2000" placeholder="Message ${esc((c.full_name || '').split(' ')[0] || 'them')}…">${esc(MSG.coachDraft[c.id] || '')}</textarea><button class="btn btn-primary" id="cMsgSend">Send</button></div></div>`;
+}
+function bindCoachMessages() {
+  const $ = id => document.getElementById(id), c = C.clients.find(x => x.id === C.sel); if (!c || !$('cMsgSend')) return;
+  const unread = (C.msgs[c.id] || []).filter(m => m.sender_id === c.id && !m.read_at);
+  if (unread.length) { unread.forEach(m => { m.read_at = new Date().toISOString(); }); api.markMessagesRead(unread.map(m => m.id)).catch(() => {}); }
+  $('cMsgTxt').oninput = e => { MSG.coachDraft[c.id] = e.target.value; };
+  $('cMsgSend').onclick = async () => {
+    const txt = $('cMsgTxt').value.trim(); if (!txt) return;
+    $('cMsgSend').disabled = true;
+    try { const m = await api.sendMessage(c.id, txt); (C.msgs[c.id] ||= []).unshift(m); MSG.coachDraft[c.id] = ''; api.notifyMessage(m.id); toast('Sent'); renderShell(); }
+    catch (e) { $('cMsgSend').disabled = false; toast("Couldn't send."); }
+  };
+}
+
+/* ==========================================================
+   PUSH NOTIFICATION REMINDERS
+   ========================================================== */
+const pushSupported = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+const isStandalone = () => window.navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent);
+const hourLabel = h => new Date(2000, 0, 1, h).toLocaleTimeString(undefined, { hour: 'numeric' });
+const b64ToBytes = s => { const p = '='.repeat((4 - s.length % 4) % 4), b = atob((s + p).replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(b, c => c.charCodeAt(0)); };
+function remindersCard() {
+  if (!S.pepReady) return '';
+  const st = S.settings || {}, on = !!st.reminders_on && Notification?.permission === 'granted', hr = st.reminder_hour ?? 9;
+  let body;
+  if (!pushSupported() || (isIOS() && !isStandalone())) body = `<div class="v txt" style="font-size:14px">${isIOS() ? 'To get reminders on iPhone, add this app to your Home Screen first (Share button → Add to Home Screen), then open it from there. Needs iOS 16.4 or newer.' : "This browser doesn't support notifications."}</div>`;
+  else if (window.Notification && Notification.permission === 'denied') body = `<div class="v txt" style="font-size:14px">Notifications are blocked. Turn them on in your phone's <b>Settings → Notifications → Wilder Transforms</b>, then come back here.</div>`;
+  else body = `<div class="v txt" style="font-size:14px">${on ? `On: daily at <b>${hourLabel(hr)}</b>, only if you haven't locked in yet. Messages from Zane come through too.` : 'One nudge a day at the time you pick, only if you haven\'t locked in yet. Plus a ping when Zane messages you.'}</div>
+    <label class="lbl" style="margin-top:12px">Remind me at</label>
+    <select class="field" id="remHour">${Array.from({ length: 17 }, (_, i) => i + 6).map(h => `<option value="${h}" ${h === hr ? 'selected' : ''}>${hourLabel(h)}</option>`).join('')}</select>
+    <div style="display:grid;grid-template-columns:${on ? '1fr 1fr' : '1fr'};gap:8px;margin-top:10px">
+      <button class="btn btn-primary" id="remOn" style="padding:12px;font-size:14px">${on ? 'Save time' : 'Turn on reminders'}</button>
+      ${on ? '<button class="btn btn-ghost" id="remTest" style="padding:12px;font-size:14px">Send a test</button>' : ''}</div>
+    ${on ? '<button class="btn" id="remOff" style="margin-top:6px;color:var(--muted);padding:10px">Turn off reminders</button>' : ''}`;
+  return `<div class="card"><div class="k">Reminders</div>${body}</div>`;
+}
+async function enablePush() {
+  const reg = await navigator.serviceWorker.ready;
+  const perm = await Notification.requestPermission();
+  if (perm !== 'granted') throw new Error('denied');
+  const r = await fetch('/api/push-key'); const { key, error } = await r.json().catch(() => ({}));
+  if (!key) throw new Error(error || 'Push is not set up yet.');
+  let sub = await reg.pushManager.getSubscription();
+  if (sub && sub.options?.applicationServerKey && btoa(String.fromCharCode(...new Uint8Array(sub.options.applicationServerKey))) !== btoa(String.fromCharCode(...b64ToBytes(key)))) { await sub.unsubscribe(); sub = null; }
+  if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(key) });
+  const j = sub.toJSON();
+  await api.savePushSub({ endpoint: j.endpoint, p256dh: j.keys.p256dh, auth: j.keys.auth });
+}
+function bindReminders() {
+  const $ = id => document.getElementById(id);
+  $('remOn') && ($('remOn').onclick = async () => {
+    const hour = +$('remHour').value; $('remOn').disabled = true;
+    try {
+      if (DEMO) { /* demo mode can't subscribe */ } else await enablePush();
+      S.settings = { ...(S.settings || {}), reminders_on: true, reminder_hour: hour, reminder_tz: Intl.DateTimeFormat().resolvedOptions().timeZone };
+      await api.saveSettings(S.settings);
+      toast(`Reminders on: ${hourLabel(hour)} daily`); renderShell();
+    } catch (e) { $('remOn').disabled = false; toast(e.message === 'denied' ? 'You tapped "Don\'t Allow". Turn notifications on in Settings to use reminders.' : (e.message || "Couldn't turn on reminders.")); }
+  });
+  $('remTest') && ($('remTest').onclick = async () => { try { await api.testPush(); toast('Sent. It should pop up in a few seconds.'); } catch (e) { toast(e.message); } });
+  $('remOff') && ($('remOff').onclick = async () => { S.settings = { ...(S.settings || {}), reminders_on: false }; try { await api.saveSettings(S.settings); } catch (e) {} renderShell(); toast('Reminders off'); });
+}
+
+/* ==========================================================
+   PROGRESS PHOTO TIMELINE (private: you + Zane)
+   ========================================================== */
+const PH = { pose: 'front', sel: [], view: 'grid', split: 50 };
+function allPhotos() {   // own photos + weekly check-in photos, newest first
+  const own = (S.photos || []).map(p => ({ id: p.id, date: p.taken_on, pose: p.pose || 'other', path: p.path, own: true }));
+  const ci = (S.checkins || []).filter(c => c.kind === 'weekly').flatMap(c => (c.photos || []).map((path, i) => ({ id: 'ci-' + c.id + '-' + i, date: c.check_date, pose: 'check-in', path })));
+  return [...own, ...ci].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+}
+function photosCard() {
+  if (!S.photoReady || avGentle()) return '';
+  const all = allPhotos();
+  return `<div class="card"><div class="k">Progress photos</div>
+    <div class="v txt" style="font-size:14px">${all.length ? `${all.length} photo${all.length > 1 ? 's' : ''} · since ${new Date(all[all.length - 1].date + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })}` : 'Take front, side and back photos every couple of weeks. Watching yourself change is the best motivation there is.'}</div>
+    <button class="btn btn-ghost" id="phOpen" style="margin-top:12px">${all.length ? 'Open timeline' : 'Add your first photos'}</button></div>`;
+}
+const fmtD = d => new Date(d + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+function photosHtml() {
+  const all = allPhotos();
+  if (PH.view === 'compare' && PH.sel.length === 2) {
+    const [a, b] = PH.sel.map(id => all.find(p => p.id === id)).sort((x, y) => (x.date < y.date ? -1 : 1));
+    return `<div class="ov-top"><div class="display ov-title" style="margin:0">Before <span class="accent">/ now</span></div><button class="link" id="phBack">Back</button></div>
+      <div class="cmp" id="cmp"><img data-ciph-img="${esc(b.path)}" alt="Newer"/><img class="cmp-a" data-ciph-img="${esc(a.path)}" alt="Older" style="clip-path:inset(0 ${100 - PH.split}% 0 0)"/><div class="cmp-bar" style="left:${PH.split}%"></div>
+        <span class="cmp-l">${fmtD(a.date)}</span><span class="cmp-r">${fmtD(b.date)}</span></div>
+      <input type="range" id="cmpRange" min="0" max="100" value="${PH.split}" style="width:100%;margin-top:14px" aria-label="Drag to compare" />
+      <p class="muted" style="font-size:12px;text-align:center">Drag to compare. ${Math.round((new Date(b.date) - new Date(a.date)) / 864e5)} days apart.</p>`;
+  }
+  const groups = {}; all.forEach(p => (groups[p.date] ||= []).push(p));
+  return `<div class="ov-top"><div class="display ov-title" style="margin:0">Progress <span class="accent">photos</span></div><button class="link" id="phClose">Close</button></div>
+    <div class="ph-add"><select class="field" id="phPose">${['front', 'side', 'back', 'other'].map(p => `<option value="${p}" ${PH.pose === p ? 'selected' : ''}>${p[0].toUpperCase() + p.slice(1)}</option>`).join('')}</select>
+      <label class="btn btn-primary" style="padding:12px;font-size:14px;cursor:pointer"><input type="file" accept="image/*" id="phFile" hidden multiple />+ Add photos</label></div>
+    ${all.length >= 2 ? `<div class="notice" style="margin:12px 0 0;font-size:13px">${PH.sel.length === 0 ? 'Tap two photos to compare them side by side.' : PH.sel.length === 1 ? 'Now tap a second photo.' : ''}${PH.sel.length === 2 ? '<button class="btn btn-primary" id="phCompare" style="padding:10px;font-size:14px">Compare these two</button>' : ''}</div>` : ''}
+    ${Object.entries(groups).map(([d, ps]) => `<div class="ph-day"><b>${fmtD(d)}</b><div class="ph-grid">${ps.map(p => `<button class="ph-cell ${PH.sel.includes(p.id) ? 'sel' : ''}" data-ph="${esc(p.id)}"><img data-ciph-img="${esc(p.path)}" alt="${esc(p.pose)} photo"/><span>${esc(p.pose)}</span>${p.own ? `<i data-phdel="${esc(p.id)}" aria-label="Delete">×</i>` : ''}</button>`).join('')}</div></div>`).join('') || '<div class="empty" style="margin-top:14px"><b>No photos yet</b>Same spot, same lighting, relaxed. Front, side and back.</div>'}
+    <p class="muted" style="font-size:12px;text-align:center;margin-top:12px">Private: only you and Zane can see these.</p>`;
+}
+async function hydratePhotoImgs() {
+  const els = [...document.querySelectorAll('[data-ciph-img]')]; if (!els.length) return;
+  const need = [...new Set(els.map(e => e.dataset.ciphImg).filter(p => !CI.urls[p]))];
+  if (need.length) { try { const urls = await api.photoUrls(need); need.forEach((p, i) => { CI.urls[p] = urls[i]; }); } catch (e) { return; } }
+  els.forEach(e => { const u = CI.urls[e.dataset.ciphImg]; if (u && e.src !== u) e.src = u; });
+}
+function bindPhotos() {
+  const $ = id => document.getElementById(id);
+  $('phOpen') && ($('phOpen').onclick = () => { PH.sel = []; PH.view = 'grid'; openOverlay('photos'); });
+  if (S.overlay !== 'photos') return;
+  hydratePhotoImgs();
+  $('phClose') && ($('phClose').onclick = closeOverlay);
+  $('phBack') && ($('phBack').onclick = () => { PH.view = 'grid'; renderShell(); });
+  $('phPose') && ($('phPose').onchange = e => { PH.pose = e.target.value; });
+  $('phFile') && ($('phFile').onchange = async e => {
+    const files = [...e.target.files].slice(0, 6); if (!files.length) return;
+    toast('Uploading…');
+    for (const f of files) {
+      try { const blob = await shrinkImage(f, 1600); const path = await api.uploadCheckinPhoto(blob, `progress/${TODAY()}-${PH.pose}-${Date.now()}.jpg`); const row = await api.addPhoto({ taken_on: TODAY(), pose: PH.pose, path }); S.photos = [row, ...(S.photos || [])]; }
+      catch (err) { toast(/progress_photos/.test(err.message || '') ? 'Run the phase 11 SQL first.' : "A photo couldn't upload."); }
+    }
+    renderShell();
+  });
+  document.querySelectorAll('[data-phdel]').forEach(x => x.onclick = async e => {
+    e.stopPropagation(); if (!confirm('Delete this photo?')) return;
+    const p = (S.photos || []).find(q => q.id === x.dataset.phdel);
+    try { await api.deletePhoto(p.id, p.path); S.photos = S.photos.filter(q => q.id !== p.id); PH.sel = PH.sel.filter(id => id !== p.id); renderShell(); } catch (err) { toast("Couldn't delete it."); }
+  });
+  document.querySelectorAll('[data-ph]').forEach(b => b.onclick = () => {
+    const id = b.dataset.ph;
+    PH.sel = PH.sel.includes(id) ? PH.sel.filter(x => x !== id) : [...PH.sel.slice(-1), id];
+    const y = document.querySelector('.ov')?.scrollTop; renderShell(); const ov = document.querySelector('.ov'); if (ov && y != null) ov.scrollTop = y;
+  });
+  $('phCompare') && ($('phCompare').onclick = () => { PH.view = 'compare'; PH.split = 50; renderShell(); });
+  $('cmpRange') && ($('cmpRange').oninput = e => { PH.split = +e.target.value; $('cmp').querySelector('.cmp-a').style.clipPath = `inset(0 ${100 - PH.split}% 0 0)`; $('cmp').querySelector('.cmp-bar').style.left = PH.split + '%'; });
+}
+
+/* ==========================================================
+   FOOD SEARCH + BARCODE SCAN (Open Food Facts, free + common foods built in)
+   ========================================================== */
+// Common whole foods, per 100 g (cooked where noted). Approximate USDA values.
+const COMMON_FOODS = [
+  ['Chicken breast, cooked', 165, 31, 0, 3.6, 113, '4 oz'], ['Chicken thigh, cooked (skinless)', 209, 26, 0, 10.9, 113, '4 oz'],
+  ['Ground beef 90/10, cooked', 217, 26, 0, 11.7, 113, '4 oz'], ['Ground beef 80/20, cooked', 254, 26, 0, 17, 113, '4 oz'],
+  ['Ground turkey 93/7, cooked', 170, 22, 0, 9, 113, '4 oz'], ['Sirloin steak, cooked', 200, 30, 0, 8, 113, '4 oz'],
+  ['Salmon, cooked', 206, 22, 0, 12, 113, '4 oz'], ['Tilapia, cooked', 128, 26, 0, 2.7, 113, '4 oz'], ['Shrimp, cooked', 99, 24, 0.2, 0.3, 113, '4 oz'],
+  ['Tuna, canned in water', 116, 26, 0, 0.8, 113, '1 can, drained'], ['Egg, whole', 143, 12.6, 0.7, 9.5, 50, '1 large egg'], ['Egg whites', 52, 10.9, 0.7, 0.2, 100, '~3 egg whites'],
+  ['Bacon, cooked', 541, 37, 1.4, 42, 16, '2 slices'], ['White rice, cooked', 130, 2.7, 28, 0.3, 158, '1 cup'], ['Brown rice, cooked', 123, 2.7, 25.6, 1, 195, '1 cup'],
+  ['Pasta, cooked', 158, 5.8, 31, 0.9, 140, '1 cup'], ['Oats, dry', 389, 16.9, 66, 6.9, 40, '1/2 cup'], ['Potato, baked', 93, 2.5, 21, 0.1, 173, '1 medium'],
+  ['Sweet potato, baked', 90, 2, 20.7, 0.2, 114, '1 medium'], ['Whole wheat bread', 250, 12, 43, 3.5, 28, '1 slice'], ['Flour tortilla', 300, 8, 50, 7.5, 45, '1 tortilla (8")'],
+  ['Bagel, plain', 250, 10, 49, 1.5, 105, '1 bagel'], ['Banana', 89, 1.1, 22.8, 0.3, 118, '1 medium'], ['Apple', 52, 0.3, 13.8, 0.2, 182, '1 medium'],
+  ['Blueberries', 57, 0.7, 14.5, 0.3, 148, '1 cup'], ['Strawberries', 32, 0.7, 7.7, 0.3, 152, '1 cup'], ['Broccoli, cooked', 35, 2.4, 7.2, 0.4, 156, '1 cup'],
+  ['Spinach, raw', 23, 2.9, 3.6, 0.4, 30, '1 cup'], ['Avocado', 160, 2, 8.5, 14.7, 50, '1/3 avocado'], ['Black beans, cooked', 132, 8.9, 23.7, 0.5, 172, '1 cup'],
+  ['Greek yogurt, nonfat plain', 59, 10.2, 3.6, 0.4, 170, '3/4 cup'], ['Cottage cheese, 2%', 81, 10.5, 4.8, 2.3, 113, '1/2 cup'], ['Milk, 2%', 50, 3.3, 4.8, 2, 244, '1 cup'],
+  ['Cheddar cheese', 403, 25, 1.3, 33, 28, '1 oz'], ['Whey protein powder', 400, 80, 10, 5, 30, '1 scoop'], ['Peanut butter', 588, 25, 20, 50, 32, '2 tbsp'],
+  ['Almonds', 579, 21, 21.6, 50, 28, '1 oz (~23)'], ['Olive oil', 884, 0, 0, 100, 13.5, '1 tbsp'], ['Butter', 717, 0.9, 0.1, 81, 14, '1 tbsp'], ['Honey', 304, 0.3, 82, 0, 21, '1 tbsp'],
+].map(([n, kcal, p, c, f, g, label]) => ({ src: 'common', name: n, per100: { kcal, p, c, f }, serving: { g, label } }));
+const FS = { q: '', results: [], loading: false, err: '', pick: null, amt: 1, unit: 'serving', scan: false, stream: null, reader: null };
+const r1 = n => Math.round(n * 10) / 10;
+function offToFood(p) {   // Open Food Facts product → our shape (per 100 g + serving)
+  const n = p.nutriments || {}, sq = parseFloat(p.serving_quantity);
+  const per100 = { kcal: +n['energy-kcal_100g'] || (n['energy_100g'] ? n['energy_100g'] / 4.184 : 0), p: +n.proteins_100g || 0, c: +n.carbohydrates_100g || 0, f: +n.fat_100g || 0 };
+  if (!per100.kcal && !per100.p) return null;
+  return { src: 'off', name: [p.product_name, p.brands && String(p.brands).split(',')[0]].filter(Boolean).join(' · ') || 'Food', per100, serving: sq > 0 ? { g: sq, label: p.serving_size || `${sq} g` } : null };
+}
+function foodMacros(food, amt, unit) {
+  const g = unit === 'serving' && food.serving ? food.serving.g * amt : amt;
+  return { kcal: r1(food.per100.kcal * g / 100), protein: r1(food.per100.p * g / 100), carbs: r1(food.per100.c * g / 100), fat: r1(food.per100.f * g / 100), grams: Math.round(g) };
+}
+async function foodSearch(q) {
+  FS.q = q; FS.err = ''; const low = q.toLowerCase().trim();
+  const local = COMMON_FOODS.filter(f => low.split(/\s+/).every(w => f.name.toLowerCase().includes(w)));
+  FS.results = local; FS.loading = true; renderShell();
+  try {
+    const url = `https://world.openfoodfacts.org/cgi/search.pl?search_terms=${encodeURIComponent(q)}&search_simple=1&json=1&page_size=20&countries_tags_en=united-states&fields=code,product_name,brands,serving_size,serving_quantity,nutriments`;
+    const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 9000);
+    const r = await fetch(url, { signal: ctl.signal }); clearTimeout(to);
+    const j = await r.json();
+    FS.results = [...local, ...(j.products || []).map(offToFood).filter(Boolean)];
+  } catch (e) { FS.err = local.length ? '' : 'Search is busy right now. Wait a few seconds and try again, or add it as Custom.'; }
+  FS.loading = false; if (S.overlay === 'food-log' && FS.q === q) renderShell();
+}
+async function lookupBarcode(code) {
+  FS.loading = true; FS.err = ''; renderShell();
+  try {
+    const r = await fetch(`https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(code)}.json?fields=product_name,brands,serving_size,serving_quantity,nutriments`);
+    const j = await r.json(); const f = j.product && offToFood(j.product);
+    if (!f) throw new Error('nf');
+    FS.pick = f; FS.amt = 1; FS.unit = f.serving ? 'serving' : 'g'; if (!f.serving) FS.amt = 100;
+  } catch (e) { FS.err = `Couldn't find that barcode (${code}). Try searching by name, or add it as Custom.`; }
+  FS.loading = false; renderShell();
+}
+function foodSearchHtml() {
+  if (FS.scan) return `<div class="scan"><video id="scanVid" playsinline muted></video><div class="scan-frame"></div></div>
+    <p class="muted" style="font-size:13px;text-align:center;margin-top:10px">Point your camera at the barcode.</p>
+    <div class="scan-manual"><input class="field" id="bcIn" inputmode="numeric" placeholder="Or type the barcode number" /><button class="btn btn-ghost" id="bcGo" style="width:auto;padding:12px 16px">Look up</button></div>
+    <button class="btn btn-ghost" id="scanStop" style="margin-top:8px">Cancel</button>`;
+  if (FS.pick) {
+    const f = FS.pick, m = foodMacros(f, FS.amt, FS.unit);
+    return `<div class="card" style="margin-top:12px"><b style="font-size:17px">${esc(f.name)}</b>
+      <div class="muted" style="font-size:12px;margin-top:2px">${f.src === 'common' ? 'Common food · approximate values' : 'From Open Food Facts · check it against the label'}</div>
+      <div class="f-amt"><input class="field" id="fsAmt" type="number" inputmode="decimal" min="0.1" step="${FS.unit === 'g' ? 1 : 0.25}" value="${FS.amt}" />
+        <select class="field" id="fsUnit">${f.serving ? `<option value="serving" ${FS.unit === 'serving' ? 'selected' : ''}>× ${esc(f.serving.label)}</option>` : ''}<option value="g" ${FS.unit === 'g' ? 'selected' : ''}>grams</option></select></div>
+      <div class="f-macros"><div><b>${Math.round(m.kcal)}</b><small>cal</small></div><div><b>${Math.round(m.protein)}g</b><small>protein</small></div><div><b>${Math.round(m.carbs)}g</b><small>carbs</small></div><div><b>${Math.round(m.fat)}g</b><small>fat</small></div></div>
+      <button class="btn btn-primary" id="fsLog" style="margin-top:12px">Log it</button><button class="btn" id="fsBack" style="margin-top:4px;color:var(--muted)">Back to results</button></div>`;
+  }
+  return `<div class="f-search"><input class="field" id="fsQ" placeholder="Search foods, e.g. chicken breast, Chobani" value="${esc(FS.q)}" enterkeyhint="search" /><button class="btn btn-primary" id="fsGo" style="width:auto;padding:12px 16px">Search</button></div>
+    <button class="btn btn-ghost" id="scanStart" style="margin-top:8px;padding:12px;font-size:14px">${ICON.scan} Scan a barcode</button>
+    ${FS.err ? `<div class="notice bad" style="margin-top:10px">${esc(FS.err)}</div>` : ''}
+    <div class="list" style="margin-top:12px">${FS.results.map((f, i) => { const m = foodMacros(f, 1, f.serving ? 'serving' : 'g'); const per = f.serving ? f.serving.label : '100 g'; const mm = f.serving ? m : foodMacros(f, 100, 'g');
+      return `<button class="row f-pick" data-fs="${i}"><span style="flex:1;min-width:0"><div class="name">${esc(f.name)}</div><div class="dose">${esc(per)} · ${Math.round(mm.kcal)} cal · ${Math.round(mm.protein)}g P</div></span><span class="f-plus">+</span></button>`; }).join('')}
+      ${FS.loading ? '<div class="center" style="padding:16px"><div class="spin"></div></div>' : ''}
+      ${!FS.loading && FS.q && !FS.results.length && !FS.err ? '<div class="empty"><b>Nothing found</b>Try different words, or add it as Custom.</div>' : ''}</div>`;
+}
+async function startScan() {
+  FS.scan = true; FS.err = ''; renderShell();
+  const vid = document.getElementById('scanVid');
+  try {
+    FS.stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false });
+    vid.srcObject = FS.stream; await vid.play();
+  } catch (e) { stopScan(); FS.err = 'Camera access was blocked. Type the barcode number instead, or allow camera access in Settings.'; FS.scan = true; renderShell(); return; }
+  const found = code => { if (!FS.scan) return; if (navigator.vibrate) navigator.vibrate(30); stopScan(); lookupBarcode(code); };
+  if ('BarcodeDetector' in window) {
+    const det = new BarcodeDetector({ formats: ['ean_13', 'ean_8', 'upc_a', 'upc_e'] });
+    const tick = async () => { if (!FS.scan) return; try { const c = await det.detect(vid); if (c[0]) return found(c[0].rawValue); } catch (e) {} requestAnimationFrame(tick); };
+    tick(); return;
+  }
+  // iPhone Safari has no built-in barcode reader, so load a free one on demand
+  try {
+    if (!window.ZXing) await new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+    const hints = new Map(); hints.set(ZXing.DecodeHintType.POSSIBLE_FORMATS, [ZXing.BarcodeFormat.EAN_13, ZXing.BarcodeFormat.EAN_8, ZXing.BarcodeFormat.UPC_A, ZXing.BarcodeFormat.UPC_E]);
+    FS.reader = new ZXing.BrowserMultiFormatReader(hints);
+    FS.reader.decodeFromVideoElementContinuously(vid, (res) => { if (res) found(res.getText()); });
+  } catch (e) { FS.err = "The scanner couldn't load. Type the barcode number below."; renderShell(); }
+}
+function stopScan() {
+  FS.scan = false;
+  try { FS.reader && FS.reader.reset(); } catch (e) {} FS.reader = null;
+  try { FS.stream && FS.stream.getTracks().forEach(t => t.stop()); } catch (e) {} FS.stream = null;
+}
+function bindFoodSearch() {
+  const $ = id => document.getElementById(id);
+  const go = () => { const q = $('fsQ').value.trim(); if (q.length >= 2) foodSearch(q); };
+  $('fsGo') && ($('fsGo').onclick = go);
+  $('fsQ') && ($('fsQ').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+  $('scanStart') && ($('scanStart').onclick = startScan);
+  $('scanStop') && ($('scanStop').onclick = () => { stopScan(); renderShell(); });
+  $('bcGo') && ($('bcGo').onclick = () => { const c = $('bcIn').value.replace(/\D/g, ''); if (c.length < 6) return toast('Type the full barcode number.'); stopScan(); lookupBarcode(c); });
+  document.querySelectorAll('[data-fs]').forEach(b => b.onclick = () => { const f = FS.results[+b.dataset.fs]; FS.pick = f; FS.unit = f.serving ? 'serving' : 'g'; FS.amt = f.serving ? 1 : 100; renderShell(); });
+  const reamt = () => { FS.amt = Math.max(0.1, parseFloat($('fsAmt').value) || 0); const m = foodMacros(FS.pick, FS.amt, FS.unit); const box = document.querySelector('.f-macros'); if (box) box.innerHTML = `<div><b>${Math.round(m.kcal)}</b><small>cal</small></div><div><b>${Math.round(m.protein)}g</b><small>protein</small></div><div><b>${Math.round(m.carbs)}g</b><small>carbs</small></div><div><b>${Math.round(m.fat)}g</b><small>fat</small></div>`; };
+  $('fsAmt') && ($('fsAmt').oninput = reamt);
+  $('fsUnit') && ($('fsUnit').onchange = e => { FS.unit = e.target.value; FS.amt = FS.unit === 'g' ? (FS.pick.serving ? Math.round(FS.pick.serving.g) : 100) : 1; renderShell(); });
+  $('fsBack') && ($('fsBack').onclick = () => { FS.pick = null; renderShell(); });
+  $('fsLog') && ($('fsLog').onclick = async () => {
+    const f = FS.pick, m = foodMacros(f, FS.amt, FS.unit);
+    if (m.kcal > 10000) return toast('That amount looks too big. Check it.');
+    $('fsLog').disabled = true;
+    const label = FS.unit === 'serving' && f.serving ? (FS.amt === 1 ? '' : ` ×${FS.amt}`) : ` (${m.grams} g)`;
+    const r = await logFoodRow({ name: (f.name + label).slice(0, 120), kcal: m.kcal, protein: m.protein, carbs: m.carbs, fat: m.fat });
+    if (r) { FS.pick = null; renderShell(); } else $('fsLog').disabled = false;
+  });
+}
+
+/* ==========================================================
+   SMART WORKOUT TOOLS: rest timer + swap a busy machine
+   ========================================================== */
+const RT = { end: 0, total: 0, t: null, ctx: null, osc: null };
+function restSeconds(txt) {
+  const s = String(txt || '').toLowerCase(), n = parseFloat(s.match(/\d+(\.\d+)?/)?.[0]);
+  if (!n) return 90;
+  return Math.min(600, Math.max(15, Math.round(/min|m\b|'/.test(s) && !/sec|s\b/.test(s) ? n * 60 : n)));
+}
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.max(0, s % 60)).padStart(2, '0')}`;
+function restBarHtml() { return `<div class="rest-bar" id="restBar" ${RT.end ? '' : 'hidden'}><div class="rest-fill" id="restFill"></div><span>Rest <b id="restLeft">${mmss(Math.max(0, Math.ceil((RT.end - Date.now()) / 1000)))}</b></span><button id="restPlus">+15s</button><button id="restSkip">Skip</button></div>`; }
+function beepAt(secs) {   // schedule the "go" beep up front so it still fires if the phone throttles timers
+  try {
+    RT.ctx = RT.ctx || new (window.AudioContext || window.webkitAudioContext)();
+    if (RT.osc) { try { RT.osc.stop(); } catch (e) {} }
+    const o = RT.ctx.createOscillator(), g = RT.ctx.createGain(), t0 = RT.ctx.currentTime + secs;
+    o.frequency.value = 880; g.gain.setValueAtTime(0, RT.ctx.currentTime); g.gain.setValueAtTime(0.25, t0); g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.6);
+    o.connect(g); g.connect(RT.ctx.destination); o.start(); o.stop(t0 + 0.65); RT.osc = o;
+  } catch (e) {}
+}
+function startRest(secs) {
+  RT.total = secs; RT.end = Date.now() + secs * 1000; beepAt(secs);
+  clearInterval(RT.t); RT.t = setInterval(tickRest, 250); tickRest();
+}
+function stopRest() { clearInterval(RT.t); RT.t = null; RT.end = 0; if (RT.osc) { try { RT.osc.stop(); } catch (e) {} RT.osc = null; } const b = document.getElementById('restBar'); if (b) b.hidden = true; }
+function tickRest() {
+  const left = Math.ceil((RT.end - Date.now()) / 1000), bar = document.getElementById('restBar');
+  if (!bar) return;
+  bar.hidden = false; document.getElementById('restLeft').textContent = mmss(Math.max(0, left));
+  document.getElementById('restFill').style.width = Math.max(0, Math.min(100, (1 - left / RT.total) * 100)) + '%';
+  if (left <= 0) { stopRest(); if (navigator.vibrate) navigator.vibrate([200, 100, 200]); toast('Rest done. Next set 💪'); }
+}
+function bindRestTools() {
+  const $ = id => document.getElementById(id);
+  $('restPlus') && ($('restPlus').onclick = () => { RT.end += 15000; RT.total += 15; beepAt(Math.ceil((RT.end - Date.now()) / 1000)); tickRest(); });
+  $('restSkip') && ($('restSkip').onclick = stopRest);
+  if (RT.end) { clearInterval(RT.t); RT.t = setInterval(tickRest, 250); tickRest(); }
+  document.querySelectorAll('[data-wodone]').forEach(b => b.onclick = () => {
+    const [ei, si] = b.dataset.wodone.split(':').map(Number), e = W.entries[ei], st = e.sets[si];
+    const wIn = document.querySelector(`[data-wo="${ei}:${si}:w"]`), rIn = document.querySelector(`[data-wo="${ei}:${si}:r"]`);
+    if (!st.d && !(+st.r > 0)) { // fill from the placeholder (last time) if they just tap done
+      if (rIn?.placeholder && +rIn.placeholder > 0) { st.r = rIn.placeholder; rIn.value = st.r; }
+      if (!st.w && wIn?.placeholder && +wIn.placeholder > 0) { st.w = wIn.placeholder; wIn.value = st.w; }
+      if (!(+st.r > 0)) { rIn?.focus(); return toast('Enter your reps first.'); }
+    }
+    st.d = !st.d; b.classList.toggle('on', st.d); b.closest('.wo-set').classList.toggle('done', st.d); saveWoDraft();
+    if (navigator.vibrate) navigator.vibrate(8);
+    if (st.d) startRest(restSeconds(e.rest)); else stopRest();
+  });
+  document.querySelectorAll('[data-woswap]').forEach(b => b.onclick = () => openSwap(+b.dataset.woswap));
+}
+// "Machine taken?" → alternatives that hit the same muscle (from the exercise library)
+function swapOptions(name, q) {
+  if (!X.lib) return [];
+  if (q) return exSearch(q, 12);
+  const cur = exMatch(name), prim = (cur?.m || '').split(',')[0].trim();
+  if (!prim) return exSearch(name, 12).filter(it => it.id !== cur?.id);
+  const pref = ['machine', 'cable', 'dumbbell', 'barbell', 'body only', 'kettlebells', 'bands'];
+  return X.lib.filter(it => it.id !== cur?.id && (it.m || '').split(',')[0].trim() === prim)
+    .map(it => ({ it, s: (pref.indexOf(it.e) + 1 || 9) + it.n.length / 60 + (it.e === cur?.e ? 0.5 : 0) }))
+    .sort((a, b) => a.s - b.s).slice(0, 12).map(x => x.it);
+}
+function openSwap(ei) {
+  const e = W.entries[ei]; if (!e) return;
+  if (!X.lib) { loadExLib(); toast('Loading exercises… tap Swap again in a second.'); return; }
+  const { el, close } = exModal(`
+    <div class="ov-top"><div class="display" style="font-size:22px;line-height:1.1">Machine <span class="accent">taken?</span></div><button class="link" data-exclose>Close</button></div>
+    <p class="muted" style="font-size:13px;margin:4px 0 10px">Swap <b style="color:var(--text)">${esc(e.name)}</b> for something that works the same muscle. Just for today.</p>
+    <input class="field" id="swQ" placeholder="Or search any exercise" />
+    <div class="exm-grid" id="swGrid"></div>`);
+  const grid = el.querySelector('#swGrid'), q = el.querySelector('#swQ');
+  const draw = () => {
+    const opts = swapOptions(e.swappedFrom || e.name, q.value.trim());
+    grid.innerHTML = opts.map(it => `<button class="exm-opt" data-sw="${esc(it.id)}"><img loading="lazy" src="${exSrc(it.i[0])}" alt="" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${EXLIB_IMG[1]}${it.i[0]}'}"/><span>${esc(it.n)}</span></button>`).join('') || '<p class="muted" style="grid-column:1/-1;text-align:center">No matches. Try another word.</p>';
+    grid.querySelectorAll('[data-sw]').forEach(b => b.onclick = () => {
+      const it = X.byId[b.dataset.sw]; if (!e.swappedFrom) e.swappedFrom = e.name;
+      e.name = it.n; saveWoDraft(); close(); renderShell(); toast(`Swapped to ${it.n}`);
+    });
+  };
+  q.oninput = draw; draw();
+}
+
+/* ==========================================================
+   SHAREABLE MONTHLY RECAP
+   ========================================================== */
+const RC = { month: null, url: null, blob: null, showWeight: false };
+const monthKey = d => d.slice(0, 7);
+const prevMonth = () => { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() - 1); return iso(d).slice(0, 7); };
+const monthName = k => new Date(k + '-15T12:00:00').toLocaleDateString(undefined, { month: 'long' });
+function recapStats(k) {
+  const inM = d => d && d.slice(0, 7) === k;
+  const wos = (S.workouts || []).filter(w => inM(w.log_date));
+  const older = (S.workouts || []).filter(w => w.log_date < k + '-01');
+  // PRs: sets in this month that beat everything before them
+  let prs = 0; const best = bests(older);
+  wos.slice().sort((a, b) => (a.created_at < b.created_at ? -1 : 1)).forEach(w => (w.entries || []).forEach(e => {
+    const key = exKey(e.name), top = Math.max(...e.sets.map(st => e1rm(+st.w || 0, +st.r || 0)));
+    if (best[key] && top > best[key].v + 0.01) prs++;
+    if (!best[key] || top > best[key].v) best[key] = { v: top };
+  }));
+  const vol = wos.reduce((n, w) => n + (w.entries || []).reduce((m, e) => m + e.sets.reduce((x, st) => x + (+st.w || 0) * (+st.r || 0), 0), 0), 0);
+  const lockIns = (S.checkins || []).filter(c => c.kind === 'daily' && inM(c.check_date)).length;
+  const suppDays = new Set([...S.logs].map(x => x.split('|')[1]).filter(inM)).size;
+  const ws = weightsAsc().filter(w => inM(w.log_date));
+  const wDelta = ws.length >= 2 ? Number(ws[ws.length - 1].weight_lb) - Number(ws[0].weight_lb) : null;
+  return { workouts: wos.length, prs, vol, lockIns, suppDays, wDelta };
+}
+function recapCard() {
+  if (!S.woReady || new Date().getDate() > 7) return '';
+  const k = prevMonth(), st = recapStats(k);
+  if (st.workouts + st.lockIns + st.suppDays < 3) return '';
+  let seen = false; try { seen = localStorage.getItem('wt-recap-' + S.user.id) === k; } catch (e) {}
+  if (seen) return '';
+  return `<div class="card recap-cta"><div><b>Your ${monthName(k)} recap is ready</b><div class="muted" style="font-size:13px;margin-top:3px">${st.workouts} workouts · ${st.prs} PRs · ${st.lockIns} Lock Ins</div></div>
+    <button class="btn btn-primary" data-recap="${k}" style="width:auto;padding:11px 16px;font-size:14px">See it</button></div>`;
+}
+function meRecapCard() {
+  if (!S.woReady) return '';
+  const now = TODAY().slice(0, 7), prev = prevMonth();
+  return `<div class="card"><div class="k">Monthly recap</div><div class="v txt" style="font-size:14px">A shareable card of your month: workouts, PRs, streaks and your avatar.</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px"><button class="btn btn-ghost" data-recap="${prev}" style="padding:12px;font-size:14px">${monthName(prev)}</button><button class="btn btn-ghost" data-recap="${now}" style="padding:12px;font-size:14px">${monthName(now)} so far</button></div></div>`;
+}
+function resolvedColors() {
+  const cs = getComputedStyle(document.documentElement);
+  return { a: cs.getPropertyValue('--accent').trim() || '#ff6a1a', a2: cs.getPropertyValue('--accent-2').trim() || '#ffb000', argb: cs.getPropertyValue('--accent-rgb').trim() || '255,106,26', bg: cs.getPropertyValue('--bg').trim() || '#0a0a09' };
+}
+function svgImg(svg, col) {
+  const s = svg.replace(/<svg /, '<svg xmlns="http://www.w3.org/2000/svg" width="280" height="400" ').replace(/var\(--accent-2\)/g, col.a2).replace(/var\(--accent\)/g, col.a).replace(/rgba\(var\(--accent-rgb\),([^)]+)\)/g, `rgba(${col.argb},$1)`).replace(/style="filter:[^"]*"/, '').replace(/ data-def /g, ' data-def="1" ');   // SVG-as-image must be strict XML
+  return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s); });
+}
+async function buildRecap(k) {
+  const st = recapStats(k), col = resolvedColors(), W_ = 1080, H = 1920;
+  const cv = document.createElement('canvas'); cv.width = W_; cv.height = H; const g = cv.getContext('2d');
+  try { await document.fonts.load('120px Anton'); } catch (e) {}
+  const disp = (sz) => `${sz}px Anton, Impact, "Arial Black", sans-serif`, body = (sz, w = 700) => `${w} ${sz}px -apple-system, "Segoe UI", Roboto, Arial, sans-serif`;
+  g.fillStyle = '#0b0b0a'; g.fillRect(0, 0, W_, H);
+  let rg = g.createRadialGradient(W_ * .85, 120, 40, W_ * .85, 120, 900); rg.addColorStop(0, `rgba(${col.argb},.45)`); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.fillRect(0, 0, W_, H);
+  rg = g.createRadialGradient(0, H, 40, 0, H, 800); rg.addColorStop(0, `rgba(${col.argb},.22)`); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.fillRect(0, 0, W_, H);
+  g.fillStyle = col.a; g.font = body(30, 800); g.letterSpacing = '6px'; g.fillText('WILDER TRANSFORMS', 80, 140); g.letterSpacing = '0px';
+  g.fillStyle = '#f3efe6'; g.font = disp(170); g.fillText(monthName(k).toUpperCase(), 76, 330);
+  const lg = g.createLinearGradient(80, 0, 900, 0); lg.addColorStop(0, col.a); lg.addColorStop(1, col.a2); g.fillStyle = lg; g.font = disp(150); g.fillText('LOCKED IN.', 76, 480);
+  // avatar start → now (or a big streak ring if they don't use the avatar)
+  const hasAv = S.avReady && avConfigured() && !avGentle();
+  if (!hasAv) {
+    g.lineWidth = 26; g.strokeStyle = 'rgba(255,255,255,.07)'; g.beginPath(); g.arc(540, 790, 210, 0, Math.PI * 2); g.stroke();
+    const pct = Math.min(1, (st.lockIns || st.suppDays || 0) / 30), rg2 = g.createLinearGradient(330, 0, 750, 0); rg2.addColorStop(0, col.a); rg2.addColorStop(1, col.a2);
+    g.strokeStyle = rg2; g.lineCap = 'round'; g.beginPath(); g.arc(540, 790, 210, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.max(0.04, pct)); g.stroke(); g.lineCap = 'butt';
+    g.fillStyle = '#f3efe6'; g.font = disp(170); g.textAlign = 'center'; g.fillText(String(Math.max(st.lockIns, st.suppDays)), 540, 850);
+    g.fillStyle = '#a9a395'; g.font = body(32, 700); g.fillText('days locked in', 540, 905); g.textAlign = 'left';
+  }
+  if (hasAv) {
+    const s0 = avSt(), [a, b] = avEnds(s0.avatar_sex, s0.avatar_goal);
+    try {
+      const i1 = await svgImg(avatarSvg(a, s0.avatar_sex, { glow: .2 }), col), i2 = await svgImg(avatarSvg(avLerp(a, b, avProgress()), s0.avatar_sex, { glow: .9 }), col);
+      g.globalAlpha = .55; g.drawImage(i1, 120, 560, 280, 400); g.globalAlpha = 1; g.drawImage(i2, 640, 540, 320, 457);
+      g.fillStyle = '#8f8a7e'; g.font = body(28, 800); g.fillText('START', 205, 1000); g.fillStyle = col.a; g.fillText('NOW', 768, 1030);
+      g.fillStyle = '#5c584f'; g.font = body(70, 800); g.fillText('→', 485, 790);
+    } catch (e) {}
+  }
+  const tiles = [[st.workouts, 'workouts'], [st.prs, 'new PRs'], [st.lockIns, 'Lock In days'], [st.suppDays, 'supplement days']];
+  if (st.vol > 0) tiles.push([st.vol >= 1e5 ? Math.round(st.vol / 1000) + 'k' : Math.round(st.vol).toLocaleString(), 'lb moved']);
+  if (RC.showWeight && st.wDelta != null && !avGentle()) tiles.push([(st.wDelta < 0 ? '−' : '+') + (Math.round(Math.abs(st.wDelta) * 10) / 10) + ' lb', 'weight change']);
+  else tiles.push([S.streak, 'day streak']);
+  tiles.slice(0, 6).forEach(([v, l], i) => {
+    const x = 80 + (i % 2) * 470, y = 1090 + Math.floor(i / 2) * 230;
+    g.fillStyle = 'rgba(255,255,255,.05)'; g.strokeStyle = 'rgba(255,255,255,.09)'; g.lineWidth = 2;
+    g.beginPath(); g.roundRect ? g.roundRect(x, y, 450, 200, 28) : g.rect(x, y, 450, 200); g.fill(); g.stroke();
+    g.fillStyle = '#f3efe6'; g.font = disp(96); g.fillText(String(v), x + 34, y + 120);
+    g.fillStyle = '#a9a395'; g.font = body(30, 700); g.fillText(l, x + 36, y + 168);
+  });
+  g.fillStyle = '#6f6a5f'; g.font = body(28, 600); g.fillText('Body. Mind. Brotherhood.', 80, 1830);
+  g.fillStyle = col.a; g.font = body(28, 800); g.textAlign = 'right'; g.fillText('#LockIn', 1000, 1830); g.textAlign = 'left';
+  return await new Promise(r => cv.toBlob(r, 'image/png'));
+}
+async function openRecap(k) {
+  RC.month = k; RC.url && URL.revokeObjectURL(RC.url); RC.url = null; openOverlay('recap');
+  try { localStorage.setItem('wt-recap-' + S.user.id, k); } catch (e) {}
+  RC.blob = await buildRecap(k); RC.url = URL.createObjectURL(RC.blob);
+  if (S.overlay === 'recap') renderShell();
+}
+function recapHtml() {
+  const st = recapStats(RC.month || TODAY().slice(0, 7));
+  return `<div class="ov-top"><div class="display ov-title" style="margin:0">${monthName(RC.month)} <span class="accent">recap</span></div><button class="link" id="rcClose">Close</button></div>
+    ${RC.url ? `<img class="recap-img" src="${RC.url}" alt="Your monthly recap"/>` : '<div class="center" style="min-height:300px"><div class="spin"></div></div>'}
+    ${st.wDelta != null && !avGentle() ? `<label class="check-line" style="margin-top:12px"><input type="checkbox" id="rcW" ${RC.showWeight ? 'checked' : ''}/> <span>Show my weight change on the card</span></label>` : ''}
+    <button class="btn btn-primary" id="rcShare" style="margin-top:12px" ${RC.url ? '' : 'disabled'}>Share</button>
+    <p class="muted" style="font-size:12px;text-align:center;margin-top:8px">Post it to your story and tag Zane.</p>`;
+}
+function bindRecap() {
+  document.querySelectorAll('[data-recap]').forEach(b => b.onclick = () => openRecap(b.dataset.recap));
+  if (S.overlay !== 'recap') return;
+  const $ = id => document.getElementById(id);
+  $('rcClose').onclick = closeOverlay;
+  $('rcW') && ($('rcW').onchange = async e => { RC.showWeight = e.target.checked; RC.url = null; renderShell(); RC.blob = await buildRecap(RC.month); RC.url = URL.createObjectURL(RC.blob); renderShell(); });
+  $('rcShare') && ($('rcShare').onclick = async () => {
+    const file = new File([RC.blob], `lock-in-${RC.month}.png`, { type: 'image/png' });
+    try {
+      if (navigator.canShare && navigator.canShare({ files: [file] })) await navigator.share({ files: [file], title: 'My month, locked in' });
+      else { const a = document.createElement('a'); a.href = RC.url; a.download = file.name; a.click(); toast('Saved. Post it from your photos.'); }
+    } catch (e) { if (e.name !== 'AbortError') toast("Couldn't share. Press and hold the image to save it."); }
+  });
 }
 
 /* ==========================================================
@@ -3551,6 +4190,9 @@ function viewMe() {
     <div class="card"><div class="k">Plan</div><div class="v">${{ transformation: 'Transformation Coaching', fitness: 'Fitness Coaching', app: 'Lock In App' }[p.tier] || 'Member'}</div></div>
     ${upgradeCard()}
     ${badgesCard()}
+    ${remindersCard()}
+    ${photosCard()}
+    ${meRecapCard()}
     ${meAvatarCard()}
     ${appearanceCard()}
     ${S.pepReady && !(Number(S.intake?.answers?.age) < 18) ? meInjectionCard() : ''}
@@ -3558,8 +4200,8 @@ function viewMe() {
     <p class="muted" style="font-size:12px;text-align:center;margin-top:8px">Update your card or cancel. Log in with ${esc(p.email || S.user.email)}.</p>` : ''}
     <button class="btn btn-ghost" id="out" style="margin-top:14px">Sign Out</button>`;
 }
-function bindMe() { const b = document.getElementById('out'); if (b && S.tab === 'me') b.onclick = signOut; if (S.tab === 'me') { bindAppearance(); bindBadges(); bindMeAvatar(); } }
-async function signOut() { await api.signOut(); stopPoll(); S.user = null; S.tab = 'today'; S.intake = S.program = S.suppIntake = S.protocol = S.nutIntake = S.mealPlan = null; N.loadedFor = null; N.checked = new Set(); N.view = 'plan'; S.settings = null; S.compounds = []; S.injLogs = []; S.overlay = null; S.badges = []; S.weights = []; S.avReady = false; S.checkins = []; S.workouts = []; S.foods = []; S.ciReady = S.woReady = S.foodReady = false; CI.draft = null; CI.w = null; CI.editing = false; W.entries = []; clearTimeout(waitT); waitT = null; A.shownP = null; A.view = 'now'; A.form = null; document.body.style.overflow = ''; Q.on = false; C.loaded = false; C.sel = null; S.loginStep = 'email'; sheetOpen = false; $app.classList.remove('wide'); renderLogin(); }
+function bindMe() { const b = document.getElementById('out'); if (b && S.tab === 'me') b.onclick = signOut; if (S.tab === 'me') { bindAppearance(); bindBadges(); bindMeAvatar(); bindReminders(); } }
+async function signOut() { await api.signOut(); stopPoll(); S.user = null; S.tab = 'today'; S.intake = S.program = S.suppIntake = S.protocol = S.nutIntake = S.mealPlan = null; N.loadedFor = null; N.checked = new Set(); N.view = 'plan'; S.settings = null; S.compounds = []; S.injLogs = []; S.overlay = null; S.badges = []; S.weights = []; S.avReady = false; S.checkins = []; S.workouts = []; S.foods = []; S.ciReady = S.woReady = S.foodReady = false; CI.draft = null; CI.w = null; CI.editing = false; W.entries = []; clearTimeout(waitT); waitT = null; S.msgs = []; S.photos = []; S.msgReady = S.photoReady = false; clearInterval(MSG.poll); MSG.poll = null; stopRest(); stopScan(); A.shownP = null; A.view = 'now'; A.form = null; document.body.style.overflow = ''; Q.on = false; C.loaded = false; C.sel = null; S.loginStep = 'email'; sheetOpen = false; $app.classList.remove('wide'); renderLogin(); }
 
 /* ---------- Streak ---------- */
 function computeStreak() {
@@ -3603,6 +4245,9 @@ async function loadData() {
   S.ciReady = ci.status === 'fulfilled'; S.checkins = S.ciReady ? ci.value || [] : [];   // phase 10 not run yet → features stay hidden
   S.woReady = wo.status === 'fulfilled'; S.workouts = S.woReady ? wo.value || [] : [];
   S.foodReady = fd.status === 'fulfilled'; S.foods = S.foodReady ? fd.value || [] : [];
+  const [mg, ph] = await Promise.allSettled([api.messages(S.user.id), api.photos(S.user.id)]);
+  S.msgReady = mg.status === 'fulfilled'; S.msgs = S.msgReady ? mg.value || [] : [];   // phase 11 not run yet → hidden
+  S.photoReady = ph.status === 'fulfilled'; S.photos = S.photoReady ? ph.value || [] : [];
   try { S.badges = await api.badges() || []; }
   catch (e) { try { S.badges = JSON.parse(localStorage.getItem('wt-badges-' + S.user.id) || '[]'); } catch (_) { S.badges = []; } }
   // Self-heal: if they submitted a questionnaire but nothing's published yet, nudge the server.
@@ -3629,6 +4274,7 @@ async function boot() {
     const age = Number(S.intake?.answers?.age);
     if (S.pepReady && !S.settings?.peptides_answered && !(age && age < 18)) S.overlay = 'pep-ask';
     renderShell();
+    if (new URLSearchParams(location.search).has('chat') && canChat() && !S.overlay) { history.replaceState(null, '', '/app/'); openChat(); }
   } catch (e) {
     console.error(e);
     $app.innerHTML = `<div class="soon"><div class="display">Connection <span class="accent">Issue.</span></div><p>Couldn't reach the server. Check your internet and try again.</p><button class="btn btn-primary" style="margin-top:22px" onclick="location.reload()">Retry</button></div>`;

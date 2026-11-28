@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Push key setup · Wilder Transforms</title>
+<style>
+  body{font-family:-apple-system,system-ui,Segoe UI,sans-serif;background:#0a0a09;color:#f3efe6;max-width:640px;margin:0 auto;padding:28px 18px;line-height:1.5}
+  h1{font-size:24px;margin:0 0 6px} p{color:#a9a395} .box{background:#161614;border:1px solid #2a2924;border-radius:14px;padding:16px;margin:16px 0}
+  .k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ff6a1a;margin-bottom:6px}
+  code{display:block;word-break:break-all;background:#0f0f0e;border:1px solid #2a2924;border-radius:10px;padding:12px;font-size:13px;color:#fff}
+  button{background:#ff6a1a;color:#111;border:0;border-radius:12px;padding:14px 18px;font-weight:800;font-size:16px;width:100%;cursor:pointer}
+  .copy{background:#2a2924;color:#fff;font-size:13px;padding:8px 12px;width:auto;margin-top:8px}
+  .warn{color:#ffb38a;font-size:14px}
+</style></head><body>
+<h1>Push notification keys</h1>
+<p>This makes the three keys your app needs to send phone notifications. They're made right here in your browser and are never sent anywhere. Only do this once.</p>
+<button id="go">Make my keys</button>
+<div id="out" hidden>
+  <div class="box"><div class="k">Vercel key: VAPID_PUBLIC_KEY</div><code id="pub"></code><button class="copy" data-c="pub">Copy</button></div>
+  <div class="box"><div class="k">Vercel key: VAPID_PRIVATE_KEY (secret)</div><code id="priv"></code><button class="copy" data-c="priv">Copy</button>
+    <p class="warn">Keep this one secret: only paste it into Vercel. Don't send it to anyone, and don't put it in GitHub.</p></div>
+  <div class="box"><div class="k">Vercel key: CRON_SECRET (secret)</div><code id="cron"></code><button class="copy" data-c="cron">Copy</button>
+    <p class="warn">This protects your daily reminder job. Also only goes into Vercel.</p></div>
+  <p>Paste all three into Vercel → Settings → Environment Variables, then redeploy. If you ever make new keys, everyone has to turn reminders on again.</p>
+</div>
+<script>
+const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+document.getElementById('go').onclick = async () => {
+  const kp = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']);
+  const raw = await crypto.subtle.exportKey('raw', kp.publicKey);
+  const jwk = await crypto.subtle.exportKey('jwk', kp.privateKey);
+  document.getElementById('pub').textContent = b64u(raw);
+  document.getElementById('priv').textContent = jwk.d;
+  document.getElementById('cron').textContent = b64u(crypto.getRandomValues(new Uint8Array(24)));
+  document.getElementById('out').hidden = false; document.getElementById('go').hidden = true;
+};
+document.querySelectorAll('.copy').forEach(b => b.onclick = async () => { await navigator.clipboard.writeText(document.getElementById(b.dataset.c).textContent); b.textContent = 'Copied ✓'; });
+</script></body></html>
