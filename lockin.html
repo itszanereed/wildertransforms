@@ -44,6 +44,13 @@
   .welcome.on{display:block}
   .welcome div{background:linear-gradient(135deg,rgba(242,162,60,.16),rgba(255,181,71,.08));border:1px solid rgba(242,162,60,.45);border-radius:18px;padding:20px 22px}
   .welcome b{font-size:18px}
+  /* After checkout (?welcome=1): skip the sales page, go straight to setup */
+  body.welcome-mode .hero, body.welcome-mode #features, body.welcome-mode #pricing, body.welcome-mode #how, body.welcome-mode .welcome-btn, body.welcome-mode .nav-links .btn{display:none}
+  body.welcome-mode .welcome{margin:92px auto 0}
+  body.welcome-mode .setup{padding-top:34px;border-top:0;background:none}
+  body.welcome-mode .setup h2{font-size:clamp(38px,9vw,64px)}
+  .desk-note{display:none;margin-top:12px;font-size:14px;color:var(--muted)}
+  @media (hover:hover) and (pointer:fine){body.welcome-mode .desk-note{display:block}}
 
   .hero{padding:150px 0 70px;background:radial-gradient(ellipse 70% 60% at 85% 0%,rgba(242,162,60,.18),transparent 70%),radial-gradient(ellipse 50% 50% at 0% 100%,rgba(242,162,60,.08),transparent 70%)}
   .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
@@ -161,8 +168,9 @@
 <!-- Shows after checkout when Stripe sends them back here with ?welcome=1 -->
 <div class="welcome" id="welcome"><div>
   <b>🔥 You're in. Payment confirmed.</b>
-  <p style="color:var(--muted);margin-top:6px;font-size:15px">Follow the setup steps below to get the app on your home screen. Log in with <b style="color:var(--text)">the same email you just used at checkout</b>.</p>
-  <a href="#setup" class="btn btn-primary" style="margin-top:14px;padding:12px 20px">Set it up now ↓</a>
+  <p style="color:var(--muted);margin-top:6px;font-size:15px">Two minutes and you're set. Log in with <b style="color:var(--text)">the same email you just used at checkout</b>.</p>
+  <p class="desk-note">On a computer? Do these steps on your phone: open <b style="color:var(--text)" class="app-url">wildertransforms.vercel.app/app</b> there.</p>
+  <a href="#setup" class="btn btn-primary welcome-btn" style="margin-top:14px;padding:12px 20px">Set it up now ↓</a>
 </div></div>
 
 <section class="hero">
@@ -305,7 +313,7 @@
 
   // Use whatever address the site is on (so a custom domain just works)
   document.querySelectorAll('.app-url').forEach(el => { el.textContent = location.host + '/app'; });
-  if (new URLSearchParams(location.search).has('welcome')) document.getElementById('welcome').classList.add('on');
+  if (new URLSearchParams(location.search).has('welcome')) { document.getElementById('welcome').classList.add('on'); document.body.classList.add('welcome-mode'); }
 
   const pick = os => { document.querySelectorAll('[data-os]').forEach(b => b.classList.toggle('on', b.dataset.os === os)); document.querySelectorAll('.howto').forEach(h => h.classList.toggle('on', h.id === os)); };
   document.querySelectorAll('[data-os]').forEach(b => b.onclick = () => pick(b.dataset.os));
