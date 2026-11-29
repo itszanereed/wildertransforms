@@ -86,6 +86,10 @@
   .plan h3{font-size:26px}
   .price{font-family:var(--display);font-size:56px;line-height:1;margin:14px 0 4px}
   .price small{font-family:var(--body);font-size:15px;color:var(--muted);font-weight:500}
+  .was{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:16px;color:var(--muted)}
+  .was s{text-decoration-thickness:2px;text-decoration-color:var(--accent)}
+  .was span{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--good);background:rgba(61,220,132,.12);padding:4px 8px;border-radius:99px}
+  .was + .price{margin-top:4px}
   .plan .sub{color:var(--muted);font-size:14px;min-height:42px}
   .plan ul{list-style:none;margin:18px 0 24px;display:flex;flex-direction:column;gap:9px;font-size:14px}
   .plan li::before{content:"✓";color:var(--accent);font-weight:900;margin-right:9px}
@@ -162,7 +166,7 @@
       <h1>Your whole <span class="accent">transformation</span> in your pocket.</h1>
       <p class="lead">A training program built for you, a meal plan with a shopping list, your supplement stack, and a daily mindset check-in. All built on Zane's system, ready in about a minute.</p>
       <div class="ctas">
-        <a href="#pricing" class="btn btn-primary">Get the app · $19.99/mo</a>
+        <a href="#pricing" class="btn btn-primary">Get the app · <s style="opacity:.6;font-weight:600">$29.99</s> $19.99/mo</a>
         <a href="#features" class="btn btn-ghost">See what's inside</a>
       </div>
       <small>Cancel anytime. Works on iPhone and Android. No app store needed.</small>
@@ -289,7 +293,7 @@
   // ===== Payment links: each plan's Stripe "buy.stripe.com/..." link. Leave '' to hide a plan. =====
   const PLANS = [
     { name: 'Founding Member', price: '$14.99', per: '/month', sub: 'Locked in for life. Only for the first 50 members.', tag: 'Best deal', hot: true, url: '' },
-    { name: 'Monthly', price: '$19.99', per: '/month', sub: 'Everything in the app. Cancel anytime.', url: 'https://buy.stripe.com/fZu7sMfmg8Xr8bAaDf18c04' },
+    { name: 'Monthly', price: '$19.99', was: '$29.99', per: '/month', sub: 'Launch price: lock in $19.99 before it goes up to $29.99.', tag: 'Launch price', url: 'https://buy.stripe.com/fZu7sMfmg8Xr8bAaDf18c04' },
     { name: 'Annual', price: '$149', per: '/year', sub: 'About $12.42 a month. Save 38%.', tag: 'Save 38%', url: '' },
   ];
   const PERKS = ['Custom training program', 'Meal plan + shopping list', 'Food log + barcode scanner', 'Supplement stack + streaks', 'Daily Lock In check-in', 'Progress avatar + photos', 'Daily reminders'];
@@ -298,7 +302,7 @@
   const box = document.getElementById('plans');
   box.innerHTML = shown.map(p => `
     <div class="plan ${p.hot ? 'hot' : ''}">${p.tag ? `<span class="tag">${p.tag}</span>` : ''}
-      <h3>${p.name}</h3><div class="price">${p.price}<small> ${p.per}</small></div><p class="sub">${p.sub}</p>
+      <h3>${p.name}</h3>${p.was ? `<div class="was"><s>${p.was}${p.per}</s><span>Save ${Math.round((1 - parseFloat(p.price.slice(1)) / parseFloat(p.was.slice(1))) * 100)}%</span></div>` : ''}<div class="price">${p.price}<small> ${p.per}</small></div><p class="sub">${p.sub}</p>
       <ul>${PERKS.map(x => `<li>${x}</li>`).join('')}</ul>
       <a class="btn ${p.hot || shown.length === 1 ? 'btn-primary' : 'btn-ghost'}" href="${p.url}">Get started</a></div>`).join('');
   box.classList.add('n' + shown.length);
